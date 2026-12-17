@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "istasyon 0",
+    "istasyon 1",
+    "istasyon 2",
+    "istasyon 3",
+    "istasyon 4"
+  ],
+  "values": [
+    240986.0,
+    242885.0,
+    170781.0,
+    170779.0,
+    174569.0
+  ],
+  "unit": "geçiş",
+  "method": "Spark SQL · COUNT / istasyon",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "istasyon",
+    "COUNT",
+    "NumPy"
+  ],
+  "starts": []
+}

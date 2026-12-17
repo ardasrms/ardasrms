@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Dosya sayımı,Task,0,3,
+Tarama,Task,3,10,1
+Etiket sözlüğü,Task,3,4,1
+Arama testi,Task,13,3,"2,3"
+Arşiv devri,Task,16,3,4

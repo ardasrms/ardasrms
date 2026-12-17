@@ -1,0 +1,45 @@
+<svg width="355pt" height="108pt"
+ viewBox="0.00 0.00 355.00 108.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 104)">
+<title>G</title>
+<!-- candidate -->
+<g id="node1" class="node">
+<title>candidate</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-63.5C12,-63.5 119,-63.5 119,-63.5 125,-63.5 131,-69.5 131,-75.5 131,-75.5 131,-87.5 131,-87.5 131,-93.5 125,-99.5 119,-99.5 119,-99.5 12,-99.5 12,-99.5 6,-99.5 0,-93.5 0,-87.5 0,-87.5 0,-75.5 0,-75.5 0,-69.5 6,-63.5 12,-63.5"/>
+<text text-anchor="middle" x="38.5" y="-78.4" font-family="Arial" font-size="12.00">candidate</text>
+<polyline fill="none" stroke="#a7a7ae" points="77,-63.5 77,-99.5 "/>
+<text text-anchor="start" x="89" y="-78.4" font-family="Arial" font-size="12.00">PK id</text>
+</g>
+<!-- movement -->
+<g id="node3" class="node">
+<title>movement</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M179,-23C179,-23 335,-23 335,-23 341,-23 347,-29 347,-35 347,-35 347,-68 347,-68 347,-74 341,-80 335,-80 335,-80 179,-80 179,-80 173,-80 167,-74 167,-68 167,-68 167,-35 167,-35 167,-29 173,-23 179,-23"/>
+<text text-anchor="middle" x="207" y="-48.4" font-family="Arial" font-size="12.00">movement</text>
+<polyline fill="none" stroke="#a7a7ae" points="247,-23 247,-80 "/>
+<text text-anchor="start" x="259" y="-61.4" font-family="Arial" font-size="12.00">PK person FK</text>
+<text text-anchor="start" x="259" y="-48.4" font-family="Arial" font-size="12.00">PK step FK</text>
+<text text-anchor="start" x="259" y="-35.4" font-family="Arial" font-size="12.00">entered</text>
+</g>
+<!-- candidate&#45;&gt;movement -->
+<g id="edge1" class="edge">
+<title>candidate&#45;&gt;movement</title>
+<path fill="none" stroke="#87878d" d="M131.19,-71.26C140.6,-69.77 150.45,-68.21 160.31,-66.65"/>
+<polygon fill="#87878d" stroke="#87878d" points="160.73,-68.89 166.8,-65.62 160.02,-64.39 160.73,-68.89"/>
+</g>
+<!-- stage -->
+<g id="node2" class="node">
+<title>stage</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M23.5,-0.5C23.5,-0.5 107.5,-0.5 107.5,-0.5 113.5,-0.5 119.5,-6.5 119.5,-12.5 119.5,-12.5 119.5,-32.5 119.5,-32.5 119.5,-38.5 113.5,-44.5 107.5,-44.5 107.5,-44.5 23.5,-44.5 23.5,-44.5 17.5,-44.5 11.5,-38.5 11.5,-32.5 11.5,-32.5 11.5,-12.5 11.5,-12.5 11.5,-6.5 17.5,-0.5 23.5,-0.5"/>
+<text text-anchor="middle" x="38.5" y="-19.4" font-family="Arial" font-size="12.00">stage</text>
+<polyline fill="none" stroke="#a7a7ae" points="65.5,-0.5 65.5,-44.5 "/>
+<text text-anchor="start" x="77.5" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="77.5" y="-12.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- stage&#45;&gt;movement -->
+<g id="edge2" class="edge">
+<title>stage&#45;&gt;movement</title>
+<path fill="none" stroke="#87878d" d="M119.54,-30.62C132.26,-32.56 146.24,-34.7 160.25,-36.85"/>
+<polygon fill="#87878d" stroke="#87878d" points="159.91,-39.1 166.68,-37.83 160.6,-34.6 159.91,-39.1"/>
+</g>
+</g>
+</svg>

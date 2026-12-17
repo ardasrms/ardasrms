@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    31.0,
+    31.975,
+    36.6,
+    39.975,
+    44.175
+  ],
+  "unit": "masa",
+  "method": "Ekip ortalaması · hedef kontrolü",
+  "note": "Her ekip için 40 gözlem. Hedef ≤ 40 masa. Hedefi karşılayan ekip sayısı 4/5. Ortalamalar bireysel değerlendirme için kullanılamaz.",
+  "flow": [
+    "Kayıt",
+    "Ekip",
+    "Ortalama",
+    "Hedef"
+  ],
+  "starts": []
+}

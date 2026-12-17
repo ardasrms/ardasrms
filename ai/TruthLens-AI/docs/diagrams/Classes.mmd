@@ -1,0 +1,12 @@
+classDiagram
+ BaseModel <|-- Input
+ Input <|-- Item
+ Input <|-- Auth
+ Input <|-- Link
+ Input <|-- Id
+ Id <|-- Vote
+ Id <|-- Ask
+ Net *-- Embedding
+ Net *-- LSTM
+ Net *-- Linear
+ Recurrent *-- Net

@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    80.0,
+    92.5,
+    87.5,
+    90.0,
+    95.0
+  ],
+  "unit": "%",
+  "method": "RandomForestClassifier",
+  "note": "Girdiler 0–100 endeksli. İlk 600 kayıt eğitim, kalan 200 kayıt beş eşit test dilimi. Doğruluk 89.00 %. Hedef sentetik bağıntıdan üretildi. Gerçek doğrulama gerekir.",
+  "flow": [
+    "Endeks",
+    "600 / 200",
+    "ForestC",
+    "%"
+  ],
+  "starts": []
+}

@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "Sayım",
+    "Raf kodlama",
+    "Nakliye",
+    "Mutabakat",
+    "Sevk açılışı"
+  ],
+  "values": [
+    3.0,
+    9.0,
+    10.0,
+    3.0,
+    2.0
+  ],
+  "unit": "gün",
+  "method": "Kritik yol · Gantt",
+  "note": "2 ve 3 paralel, 4 ikisini bekler. Kritik yol 1 → 3 → 4 → 5. En erken bitiş 18. gün. Paralel kolların süre farkı 1 gün. Kaynak kısıtı yok varsayıldı.",
+  "flow": [
+    "Sayım",
+    "Raf kodlama / Nakliye",
+    "Mutabakat",
+    "Sevk açılışı"
+  ],
+  "starts": [
+    0,
+    3,
+    3,
+    13,
+    16
+  ]
+}

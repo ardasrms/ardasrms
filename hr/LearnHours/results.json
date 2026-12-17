@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    7.675,
+    9.925,
+    10.05,
+    11.45,
+    12.35
+  ],
+  "unit": "saat",
+  "method": "Ekip ortalaması · hedef kontrolü",
+  "note": "Her ekip için 40 gözlem. Hedef ≥ 12 saat. Hedefi karşılayan ekip sayısı 1/5. Ortalamalar bireysel değerlendirme için kullanılamaz.",
+  "flow": [
+    "Kayıt",
+    "Ekip",
+    "Ortalama",
+    "Hedef"
+  ],
+  "starts": []
+}

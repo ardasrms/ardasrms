@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "servis 0",
+    "servis 1",
+    "servis 2",
+    "servis 3",
+    "servis 4"
+  ],
+  "values": [
+    997.0,
+    1014.0,
+    1031.0,
+    1048.0,
+    1065.0
+  ],
+  "unit": "ms",
+  "method": "Spark SQL · MAX / servis",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "servis",
+    "MAX",
+    "NumPy"
+  ],
+  "starts": []
+}

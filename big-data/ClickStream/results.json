@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "oturum 0",
+    "oturum 1",
+    "oturum 2",
+    "oturum 3",
+    "oturum 4"
+  ],
+  "values": [
+    231491.0,
+    227698.0,
+    174574.0,
+    180276.0,
+    185961.0
+  ],
+  "unit": "olay",
+  "method": "Spark SQL · COUNT / oturum",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "oturum",
+    "COUNT",
+    "NumPy"
+  ],
+  "starts": []
+}

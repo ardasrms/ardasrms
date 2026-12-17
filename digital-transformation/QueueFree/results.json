@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "%60",
+    "%70",
+    "%80",
+    "%90",
+    "%100"
+  ],
+  "values": [
+    171.0,
+    199.5,
+    228.0,
+    256.5,
+    285.0
+  ],
+  "unit": "saat/ay",
+  "method": "Kiosk · kapasite",
+  "note": "Ayda 5700 işlem, işlem başına 5 → 2 dakika. Saat değeri 200 TL, yatırım 180000 TL. %80 kullanımda teorik geri dönüş 3.9 ay. Boşalan süre nakit tasarrufu garantilemez.",
+  "flow": [
+    "Mevcut",
+    "Kiosk",
+    "Kapasite",
+    "Geri dönüş"
+  ],
+  "starts": []
+}

@@ -1,0 +1,46 @@
+<svg width="356pt" height="108pt"
+ viewBox="0.00 0.00 356.00 108.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 104)">
+<title>G</title>
+<!-- card -->
+<g id="node1" class="node">
+<title>card</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M21.5,-63.5C21.5,-63.5 99.5,-63.5 99.5,-63.5 105.5,-63.5 111.5,-69.5 111.5,-75.5 111.5,-75.5 111.5,-87.5 111.5,-87.5 111.5,-93.5 105.5,-99.5 99.5,-99.5 99.5,-99.5 21.5,-99.5 21.5,-99.5 15.5,-99.5 9.5,-93.5 9.5,-87.5 9.5,-87.5 9.5,-75.5 9.5,-75.5 9.5,-69.5 15.5,-63.5 21.5,-63.5"/>
+<text text-anchor="middle" x="33.5" y="-78.4" font-family="Arial" font-size="12.00">card</text>
+<polyline fill="none" stroke="#a7a7ae" points="57.5,-63.5 57.5,-99.5 "/>
+<text text-anchor="start" x="69.5" y="-78.4" font-family="Arial" font-size="12.00">PK id</text>
+</g>
+<!-- change_log -->
+<g id="node3" class="node">
+<title>change_log</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M169,-16.5C169,-16.5 336,-16.5 336,-16.5 342,-16.5 348,-22.5 348,-28.5 348,-28.5 348,-74.5 348,-74.5 348,-80.5 342,-86.5 336,-86.5 336,-86.5 169,-86.5 169,-86.5 163,-86.5 157,-80.5 157,-74.5 157,-74.5 157,-28.5 157,-28.5 157,-22.5 163,-16.5 169,-16.5"/>
+<text text-anchor="middle" x="201" y="-48.4" font-family="Arial" font-size="12.00">change_log</text>
+<polyline fill="none" stroke="#a7a7ae" points="245,-16.5 245,-86.5 "/>
+<text text-anchor="start" x="257" y="-67.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="257" y="-54.9" font-family="Arial" font-size="12.00">card_id FK</text>
+<text text-anchor="start" x="257" y="-41.9" font-family="Arial" font-size="12.00">channel_id FK</text>
+<text text-anchor="start" x="257" y="-28.9" font-family="Arial" font-size="12.00">enabled</text>
+</g>
+<!-- card&#45;&gt;change_log -->
+<g id="edge1" class="edge">
+<title>card&#45;&gt;change_log</title>
+<path fill="none" stroke="#87878d" d="M111.92,-73.54C123.82,-71.66 136.93,-69.59 150.21,-67.49"/>
+<polygon fill="#87878d" stroke="#87878d" points="150.67,-69.72 156.74,-66.46 149.96,-65.23 150.67,-69.72"/>
+</g>
+<!-- channel -->
+<g id="node2" class="node">
+<title>channel</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 109,-0.5 109,-0.5 115,-0.5 121,-6.5 121,-12.5 121,-12.5 121,-32.5 121,-32.5 121,-38.5 115,-44.5 109,-44.5 109,-44.5 12,-44.5 12,-44.5 6,-44.5 0,-38.5 0,-32.5 0,-32.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="33.5" y="-19.4" font-family="Arial" font-size="12.00">channel</text>
+<polyline fill="none" stroke="#a7a7ae" points="67,-0.5 67,-44.5 "/>
+<text text-anchor="start" x="79" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="79" y="-12.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- channel&#45;&gt;change_log -->
+<g id="edge2" class="edge">
+<title>channel&#45;&gt;change_log</title>
+<path fill="none" stroke="#87878d" d="M121.1,-31.6C130.47,-33.03 140.38,-34.54 150.38,-36.07"/>
+<polygon fill="#87878d" stroke="#87878d" points="150.19,-38.34 156.96,-37.07 150.88,-33.84 150.19,-38.34"/>
+</g>
+</g>
+</svg>

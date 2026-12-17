@@ -1,0 +1,51 @@
+﻿Test,FR,İşlev,Eylem,Beklenti,Durum
+TC01,FR01,Hesap açma,geçerli e-posta ve 8 karakterli parolayla kayıt ol,JWT döner ve geçmiş boş açılır,UAT bekliyor
+TC02,FR01,Hesap açma,Aynı e-postayı yeniden gönder,409 alınır,UAT bekliyor
+TC03,FR02,Oturum,doğru parolayla giriş yap,sekiz saatlik token üretilir,UAT bekliyor
+TC04,FR02,Oturum,Yanlış parola kullan,401 alınır,UAT bekliyor
+TC05,FR03,Metin,Türkçe bir haber gönder,0 ile 1 arasında risk ve model adı gelir,UAT bekliyor
+TC06,FR03,Metin,Boşluk gönder,422 alınır,UAT bekliyor
+TC07,FR04,Başlık,başlık sekmesinden giriş yap,mode alanı title olur,UAT bekliyor
+TC08,FR04,Başlık,İki karakter gir,Analiz oluşturulmaz,UAT bekliyor
+TC09,FR05,Dil,Türkçe metin için en seç,İngilizce model çağrılır,UAT bekliyor
+TC10,FR05,Dil,API ile de gönder,422 alınır,UAT bekliyor
+TC11,FR06,Bağlantı,izinli HTTPS sayfasından geçerli HTML al,başlık ve paragraflar birleştirilir,UAT bekliyor
+TC12,FR06,Bağlantı,Yerel adres gir,422 alınır,UAT bekliyor
+TC13,FR07,Toplu giriş,iki satır gönder,iki sonuç sırayla döner,UAT bekliyor
+TC14,FR07,Toplu giriş,26 kayıt gönder,İstek reddedilir,UAT bekliyor
+TC15,FR08,Açıklama,bilinen terim içeren başlık gir,detayda işaretli Δp gösterilir,UAT bekliyor
+TC16,FR08,Açıklama,Sözlük dışı terim kullan,Katkı uydurulmaz,UAT bekliyor
+TC17,FR09,Kanıt desteği,Earth orbits the Sun yaz,NASA bağlantısı ve destek görünür,UAT bekliyor
+TC18,FR09,Kanıt desteği,Sona soru işareti ekle,Doğrulanamadı görünür,UAT bekliyor
+TC19,FR10,Çelişki,Earth has two natural satellites yaz,kartla çelişiyor sonucu çıkar,UAT bekliyor
+TC20,FR10,Çelişki,İddianın sayısını three yap,Kesin hüküm verilmez,UAT bekliyor
+TC21,FR11,Dil işareti,Şok! ifadesi içeren başlık gir,Şok işaretlenir,UAT bekliyor
+TC22,FR11,Dil işareti,Nötr başlık gir,İşaret listesi boş kalır,UAT bekliyor
+TC23,FR12,Duygu,kriz savaş sözcüklerini gönder,negative görünür,UAT bekliyor
+TC24,FR12,Duygu,iyi kötü gönder,neutral görünür,UAT bekliyor
+TC25,FR13,Benzerlik,aynı haberi yeniden analiz et,önceki metin listelenir,UAT bekliyor
+TC26,FR13,Benzerlik,Başka hesapla ilk analizi yap,Önceki metin görünmez,UAT bekliyor
+TC27,FR14,Sohbet,kanıtlı kayıtta Kaynak yaz,kayıtlı bağlantı döner,UAT bekliyor
+TC28,FR14,Sohbet,Başka hesabın kimliğini kullan,404 döner,UAT bekliyor
+TC29,FR15,Sohbet geçmişi,soru sorduktan sonra sohbetleri aç,soru ve yanıt listelenir,UAT bekliyor
+TC30,FR15,Sohbet geçmişi,Farklı hesapla aç,Özel sohbet gösterilmez,UAT bekliyor
+TC31,FR16,Geçmiş,iki analizden sonra geçmişe gir,yeni kayıt önce gelir,UAT bekliyor
+TC32,FR16,Geçmiş,Tokensız geçmiş iste,401 döner,UAT bekliyor
+TC33,FR17,Favori,yıldızı seç,favorilerde kayıt görünür,UAT bekliyor
+TC34,FR17,Favori,Yıldızı tekrar seç,Kayıt favorilerden kalkar,UAT bekliyor
+TC35,FR18,Geri bildirim,+1 gönder,oy kaydolur,UAT bekliyor
+TC36,FR18,Geri bildirim,0 gönder,422 döner,UAT bekliyor
+TC37,FR19,Rapor,kendi kaydında PDF seç,PDF imzalı dosya iner,UAT bekliyor
+TC38,FR19,Rapor,Başkasının raporunu iste,404 döner,UAT bekliyor
+TC39,FR20,Filtre,analiz gününü seç,kapsanan kayıtlar sayılır,UAT bekliyor
+TC40,FR20,Filtre,Gelecek tarih seç,Sayı sıfır görünür,UAT bekliyor
+TC41,FR21,Dışa aktarım,özet sekmesinde JSON indir,seçili kayıtlar dosyaya yazılır,UAT bekliyor
+TC42,FR22,Modeller,modelleri aç,"veri kümesi, n, AUC ve makro F1 görünür",UAT bekliyor
+TC43,FR23,Tema,tema düğmesine bas,koyu arka plan açılır,UAT bekliyor
+TC44,FR24,Arayüz dili,EN seç,ana menü İngilizceye geçer,UAT bekliyor
+TC45,FR25,Yönetim,ADMIN_EMAIL hesabı ile yönetimi aç,toplam kullanıcı ve işlem sayısı gelir,UAT bekliyor
+TC46,FR26,Sağlık,health isteği yap,veritabanı yanıt verir ve ok true olur,UAT bekliyor
+TC47,FR27,Özet,üç cümle gönder,ilk iki cümle en fazla 450 karakter döner,UAT bekliyor
+TC48,FR28,Kategori,faiz ve banka içeren metin gönder,Economy etiketi döner,UAT bekliyor
+TC49,FR29,Çevrimdışı demo,HTML dosyasını açıp örnek çalıştır,LR skoru ve demo etiketi görünür,UAT bekliyor
+TC50,FR30,Çıkış,profilde çıkış seç,oturum verileri silinir ve karşılama açılır,UAT bekliyor

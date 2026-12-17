@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Kapsam,Task,0,4,
+Portal geliştirme,Task,4,3,1
+Veri aktarımı,Task,4,7,1
+Tedarikçi kabulü,Task,11,10,"2,3"
+Yayın,Task,21,4,4

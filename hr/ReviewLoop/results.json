@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    2.475,
+    2.525,
+    2.95,
+    3.175,
+    3.575
+  ],
+  "unit": "görüşme",
+  "method": "Ekip ortalaması · hedef kontrolü",
+  "note": "Her ekip için 40 gözlem. Hedef ≥ 3 görüşme. Hedefi karşılayan ekip sayısı 2/5. Ortalamalar bireysel değerlendirme için kullanılamaz.",
+  "flow": [
+    "Kayıt",
+    "Ekip",
+    "Ortalama",
+    "Hedef"
+  ],
+  "starts": []
+}

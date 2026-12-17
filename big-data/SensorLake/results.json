@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "hat 0",
+    "hat 1",
+    "hat 2",
+    "hat 3",
+    "hat 4"
+  ],
+  "values": [
+    498.977,
+    515.983,
+    532.951,
+    549.972,
+    567.118
+  ],
+  "unit": "derece",
+  "method": "Spark SQL · AVG / hat",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "hat",
+    "AVG",
+    "NumPy"
+  ],
+  "starts": []
+}

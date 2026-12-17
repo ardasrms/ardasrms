@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    9.237,
+    11.039,
+    8.616,
+    9.697,
+    9.259
+  ],
+  "unit": "teslim günü",
+  "method": "teslim günü · sapma",
+  "note": "Beş grupta 100’er gözlem. Örneklem standart sapması kullanılır. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "sapma",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

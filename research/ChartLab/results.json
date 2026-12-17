@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "Pasta",
+    "Çubuk"
+  ],
+  "values": [
+    72.342,
+    76.383
+  ],
+  "unit": "puan",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = 4.04 puan. Normal yaklaşımla %95 güven aralığı [-1.40, 9.49]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

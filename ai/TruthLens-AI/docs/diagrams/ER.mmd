@@ -1,0 +1,12 @@
+erDiagram
+ models ||--o{ model_metrics : links
+ news_sources ||--o{ news : links
+ categories ||--o{ news : links
+ models ||--o{ predictions : links
+ news ||--o{ predictions : links
+ users ||--o{ analysis_history : links
+ predictions ||--o{ analysis_history : links
+ analysis_history ||--o{ chat_history : links
+ analysis_history ||--o{ evidence : links
+ analysis_history ||--o{ feedback : links
+ analysis_history ||--o{ reports : links

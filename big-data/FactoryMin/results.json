@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "makine 0",
+    "makine 1",
+    "makine 2",
+    "makine 3",
+    "makine 4"
+  ],
+  "values": [
+    1.0,
+    18.0,
+    35.0,
+    52.0,
+    69.0
+  ],
+  "unit": "saniye",
+  "method": "Spark SQL · MIN / makine",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "makine",
+    "MIN",
+    "NumPy"
+  ],
+  "starts": []
+}

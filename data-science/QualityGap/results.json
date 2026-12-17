@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    15.0,
+    11.0,
+    14.0,
+    15.0,
+    16.0
+  ],
+  "unit": "%",
+  "method": "alan · eksik",
+  "note": "Beş grupta 100’er gözlem. 1 eksik alanı gösterir. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "eksik",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

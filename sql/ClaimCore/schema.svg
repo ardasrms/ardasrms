@@ -1,0 +1,47 @@
+<svg width="301pt" height="108pt"
+ viewBox="0.00 0.00 301.00 108.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 104)">
+<title>G</title>
+<!-- policy -->
+<g id="node1" class="node">
+<title>policy</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M13.5,-63.5C13.5,-63.5 99.5,-63.5 99.5,-63.5 105.5,-63.5 111.5,-69.5 111.5,-75.5 111.5,-75.5 111.5,-87.5 111.5,-87.5 111.5,-93.5 105.5,-99.5 99.5,-99.5 99.5,-99.5 13.5,-99.5 13.5,-99.5 7.5,-99.5 1.5,-93.5 1.5,-87.5 1.5,-87.5 1.5,-75.5 1.5,-75.5 1.5,-69.5 7.5,-63.5 13.5,-63.5"/>
+<text text-anchor="middle" x="29.5" y="-78.4" font-family="Arial" font-size="12.00">policy</text>
+<polyline fill="none" stroke="#a7a7ae" points="57.5,-63.5 57.5,-99.5 "/>
+<text text-anchor="start" x="69.5" y="-78.4" font-family="Arial" font-size="12.00">PK id</text>
+</g>
+<!-- claim -->
+<g id="node3" class="node">
+<title>claim</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M161,-10C161,-10 281,-10 281,-10 287,-10 293,-16 293,-22 293,-22 293,-81 293,-81 293,-87 287,-93 281,-93 281,-93 161,-93 161,-93 155,-93 149,-87 149,-81 149,-81 149,-22 149,-22 149,-16 155,-10 161,-10"/>
+<text text-anchor="middle" x="175.5" y="-48.4" font-family="Arial" font-size="12.00">claim</text>
+<polyline fill="none" stroke="#a7a7ae" points="202,-10 202,-93 "/>
+<text text-anchor="start" x="214" y="-74.4" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="214" y="-61.4" font-family="Arial" font-size="12.00">policy_id FK</text>
+<text text-anchor="start" x="214" y="-48.4" font-family="Arial" font-size="12.00">area FK</text>
+<text text-anchor="start" x="214" y="-35.4" font-family="Arial" font-size="12.00">day</text>
+<text text-anchor="start" x="214" y="-22.4" font-family="Arial" font-size="12.00">cost</text>
+</g>
+<!-- policy&#45;&gt;claim -->
+<g id="edge1" class="edge">
+<title>policy&#45;&gt;claim</title>
+<path fill="none" stroke="#87878d" d="M111.61,-71.51C121.47,-69.69 131.94,-67.76 142.33,-65.84"/>
+<polygon fill="#87878d" stroke="#87878d" points="142.8,-68.07 148.78,-64.65 141.97,-63.59 142.8,-68.07"/>
+</g>
+<!-- district -->
+<g id="node2" class="node">
+<title>district</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 101,-0.5 101,-0.5 107,-0.5 113,-6.5 113,-12.5 113,-12.5 113,-32.5 113,-32.5 113,-38.5 107,-44.5 101,-44.5 101,-44.5 12,-44.5 12,-44.5 6,-44.5 0,-38.5 0,-32.5 0,-32.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="29.5" y="-19.4" font-family="Arial" font-size="12.00">district</text>
+<polyline fill="none" stroke="#a7a7ae" points="59,-0.5 59,-44.5 "/>
+<text text-anchor="start" x="71" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="71" y="-12.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- district&#45;&gt;claim -->
+<g id="edge2" class="edge">
+<title>district&#45;&gt;claim</title>
+<path fill="none" stroke="#87878d" d="M113.42,-32.48C122.76,-34.15 132.6,-35.9 142.36,-37.64"/>
+<polygon fill="#87878d" stroke="#87878d" points="141.96,-39.88 148.76,-38.79 142.76,-35.41 141.96,-39.88"/>
+</g>
+</g>
+</svg>

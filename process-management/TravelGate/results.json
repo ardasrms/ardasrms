@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "%5",
+    "%10",
+    "%15",
+    "%20",
+    "%25"
+  ],
+  "values": [
+    16.05,
+    17.058,
+    18.57,
+    19.704,
+    21.594
+  ],
+  "unit": "dk",
+  "method": "İade döngüsü · BPMN",
+  "note": "İlk geçiş 15 dk, her tekrar 21 dk. İade olasılığı başına 500 işlem. Ortalama süre farkı 5.54 dk. Kuyruk beklemesi dahil edilmedi.",
+  "flow": [
+    "Planı al",
+    "Bütçeyi doğrula",
+    "Rezervasyon aç",
+    "Planı güncelle"
+  ],
+  "starts": []
+}

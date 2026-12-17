@@ -1,0 +1,39 @@
+<svg width="346pt" height="126pt"
+ viewBox="0.00 0.00 346.00 125.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 121.5)">
+<title>G</title>
+<!-- staging -->
+<g id="node1" class="node">
+<title>staging</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 113,-0.5 113,-0.5 119,-0.5 125,-6.5 125,-12.5 125,-12.5 125,-45.5 125,-45.5 125,-51.5 119,-57.5 113,-57.5 113,-57.5 12,-57.5 12,-57.5 6,-57.5 0,-51.5 0,-45.5 0,-45.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="32" y="-25.9" font-family="Arial" font-size="12.00">staging</text>
+<polyline fill="none" stroke="#a7a7ae" points="64,-0.5 64,-57.5 "/>
+<text text-anchor="start" x="76" y="-38.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="76" y="-25.9" font-family="Arial" font-size="12.00">person</text>
+<text text-anchor="start" x="76" y="-12.9" font-family="Arial" font-size="12.00">period</text>
+</g>
+<!-- student -->
+<g id="node2" class="node">
+<title>student</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M15.5,-77C15.5,-77 109.5,-77 109.5,-77 115.5,-77 121.5,-83 121.5,-89 121.5,-89 121.5,-101 121.5,-101 121.5,-107 115.5,-113 109.5,-113 109.5,-113 15.5,-113 15.5,-113 9.5,-113 3.5,-107 3.5,-101 3.5,-101 3.5,-89 3.5,-89 3.5,-83 9.5,-77 15.5,-77"/>
+<text text-anchor="middle" x="35.5" y="-91.9" font-family="Arial" font-size="12.00">student</text>
+<polyline fill="none" stroke="#a7a7ae" points="67.5,-77 67.5,-113 "/>
+<text text-anchor="start" x="79.5" y="-91.9" font-family="Arial" font-size="12.00">PK id</text>
+</g>
+<!-- activity -->
+<g id="node3" class="node">
+<title>activity</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M173,-73C173,-73 326,-73 326,-73 332,-73 338,-79 338,-85 338,-85 338,-105 338,-105 338,-111 332,-117 326,-117 326,-117 173,-117 173,-117 167,-117 161,-111 161,-105 161,-105 161,-85 161,-85 161,-79 167,-73 173,-73"/>
+<text text-anchor="middle" x="191.5" y="-91.9" font-family="Arial" font-size="12.00">activity</text>
+<polyline fill="none" stroke="#a7a7ae" points="222,-73 222,-117 "/>
+<text text-anchor="start" x="234" y="-98.4" font-family="Arial" font-size="12.00">PK person_id FK</text>
+<text text-anchor="start" x="234" y="-85.4" font-family="Arial" font-size="12.00">PK month</text>
+</g>
+<!-- student&#45;&gt;activity -->
+<g id="edge1" class="edge">
+<title>student&#45;&gt;activity</title>
+<path fill="none" stroke="#87878d" d="M121.53,-95C131.98,-95 143.12,-95 154.29,-95"/>
+<polygon fill="#87878d" stroke="#87878d" points="154.37,-97.28 160.87,-95 154.37,-92.73 154.37,-97.28"/>
+</g>
+</g>
+</svg>

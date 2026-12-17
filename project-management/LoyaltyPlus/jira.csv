@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Kural tasarımı,Task,0,4,
+Kasa entegrasyonu,Task,4,2,1
+Mobil akış,Task,4,9,1
+Puan testi,Task,13,3,"2,3"
+Pilot yayın,Task,16,9,4

@@ -1,0 +1,23 @@
+urun,eslikci,sepet,destek_pct,guven_pct,lift
+Hoparlör,Kılıf,743,14.31,50.03,1.751
+Hoparlör,Pil,742,14.29,49.97,1.751
+Kablo,Kulaklık,743,14.31,50.03,1.751
+Kulaklık,Kablo,743,14.31,50.07,1.751
+Kulaklık,Şarj cihazı,741,14.27,49.93,1.751
+Kılıf,Hoparlör,743,14.31,50.07,1.751
+Pil,Hoparlör,742,14.29,50.07,1.751
+Pil,Şarj cihazı,740,14.25,49.93,1.751
+Şarj cihazı,Kulaklık,741,14.27,50.03,1.751
+Şarj cihazı,Pil,740,14.25,49.97,1.751
+Adaptör,Kablo,885,17.05,40.32,1.410
+Kablo,Adaptör,885,17.05,59.60,1.410
+Adaptör,Kılıf,883,17.01,40.23,1.407
+Kılıf,Adaptör,883,17.01,59.50,1.407
+Adaptör,Pil,286,5.51,13.03,0.456
+Pil,Adaptör,286,5.51,19.30,0.456
+Adaptör,Hoparlör,285,5.49,12.98,0.454
+Adaptör,Şarj cihazı,284,5.47,12.94,0.454
+Hoparlör,Adaptör,285,5.49,19.19,0.454
+Şarj cihazı,Adaptör,284,5.47,19.18,0.454
+Adaptör,Kulaklık,284,5.47,12.94,0.453
+Kulaklık,Adaptör,284,5.47,19.14,0.453

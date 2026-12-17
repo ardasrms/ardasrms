@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "Sabit ekran",
+    "İlerleme"
+  ],
+  "values": [
+    68.519,
+    73.949
+  ],
+  "unit": "puan",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = 5.43 puan. Normal yaklaşımla %95 güven aralığı [0.27, 10.59]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

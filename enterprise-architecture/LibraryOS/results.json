@@ -1,0 +1,21 @@
+{
+  "labels": [
+    "Üyelik",
+    "Katalog",
+    "Dolaşım"
+  ],
+  "values": [
+    3.0,
+    2.0,
+    1.0
+  ],
+  "unit": "süreç",
+  "method": "İş / Uygulama / Teknoloji",
+  "note": "Her uygulama bir adımı destekler. Kesinti halinde o adım ve sonraki adımlar durur. Etki sayısı bağımlılık zincirinden gelir. Önbellek ve yedeklilik varsayılmadı.",
+  "flow": [
+    "Üyeyi doğrula",
+    "Kitabı ayır",
+    "İadeyi işle"
+  ],
+  "starts": []
+}

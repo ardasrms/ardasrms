@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    216.84,
+    223.561,
+    243.918,
+    224.758,
+    226.364
+  ],
+  "unit": "sipariş",
+  "method": "sipariş · ortalama",
+  "note": "Beş grupta 100’er gözlem. Toplam kayıt sayısına bölünür. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "ortalama",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

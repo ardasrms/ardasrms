@@ -1,0 +1,35 @@
+{
+  "text": "Earth orbits the Sun",
+  "mode": "title",
+  "lang": "en",
+  "model": "en / SVM",
+  "risk": 0.8898586946963936,
+  "uncertainty": 0.22028261060721288,
+  "impact": {
+    "earth": 0.0958,
+    "sun": -0.08371
+  },
+  "flags": [],
+  "clickbait": false,
+  "sentiment": "neutral",
+  "category": "Science",
+  "keywords": [
+    "earth",
+    "orbits",
+    "sun"
+  ],
+  "summary": "Earth orbits the Sun",
+  "status": "supported",
+  "sources": [
+    {
+      "text": "Earth orbits the Sun",
+      "url": "https://science.nasa.gov/earth/facts/"
+    }
+  ],
+  "similar": [],
+  "ms": 124.24,
+  "url": "",
+  "id": 1,
+  "created": "2026-12-14T21:52:26.367961+00:00",
+  "favorite": false
+}

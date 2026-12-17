@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "%5",
+    "%10",
+    "%15",
+    "%20",
+    "%25"
+  ],
+  "values": [
+    13.218,
+    15.306,
+    16.93,
+    18.148,
+    22.44
+  ],
+  "unit": "dk",
+  "method": "İade döngüsü · BPMN",
+  "note": "İlk geçiş 12 dk, her tekrar 29 dk. İade olasılığı başına 500 işlem. Ortalama süre farkı 9.22 dk. Kuyruk beklemesi dahil edilmedi.",
+  "flow": [
+    "Paketi hazırla",
+    "Testi çalıştır",
+    "Sürümü yayımla",
+    "Hatayı düzelt"
+  ],
+  "starts": []
+}

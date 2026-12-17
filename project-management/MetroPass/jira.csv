@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Pilot kapsamı,Task,0,5,
+Okuyucu kurulumu,Task,5,11,1
+Bakiye servisi,Task,5,8,1
+Geçiş testi,Task,16,11,"2,3"
+Pilot başlangıcı,Task,27,6,4

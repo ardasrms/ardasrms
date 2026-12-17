@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Bağımlılık analizi,Task,0,6,
+Ortam hazırlığı,Task,6,3,1
+Veri kopyalama,Task,6,9,1
+Kabul testi,Task,15,3,"2,3"
+Trafik devri,Task,18,9,4

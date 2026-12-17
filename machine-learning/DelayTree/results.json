@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    82.5,
+    75.0,
+    75.0,
+    82.5,
+    82.5
+  ],
+  "unit": "%",
+  "method": "DecisionTreeClassifier",
+  "note": "Girdiler 0–100 endeksli. İlk 600 kayıt eğitim, kalan 200 kayıt beş eşit test dilimi. Doğruluk 79.50 %. Hedef sentetik bağıntıdan üretildi. Gerçek doğrulama gerekir.",
+  "flow": [
+    "Endeks",
+    "600 / 200",
+    "Tree",
+    "%"
+  ],
+  "starts": []
+}

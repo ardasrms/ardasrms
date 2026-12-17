@@ -1,0 +1,80 @@
+<!doctype html><html lang="tr"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>TruthLens AI</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f6f7fa;--ink:#0f1115;--tile:white;--mut:#626978;--line:#e4e6ec;--soft:#eeefff;--accent:#5154cf;background:var(--bg);color:var(--ink);margin:0;font:15px/1.6 Inter,"Segoe UI",Arial,sans-serif}body.dark{--bg:#0f1115;--ink:white;--tile:#1a1d24;--mut:#abb1c1;--line:#323641;--soft:#292947;--accent:#aaaaff}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:18px 4%;border-bottom:1px solid var(--line);background:var(--tile)}strong{font-size:21px;letter-spacing:-1px}i{display:inline-block;vertical-align:middle;width:29px;height:29px;border:6px solid #6366f1;border-radius:50%;box-shadow:inset 0 0 0 3px var(--tile);background:var(--ink);margin-right:10px;position:relative}i:after{content:'';position:absolute;right:-10px;bottom:-6px;transform:rotate(45deg);height:5px;width:12px;background:#6366f1;border-radius:5px}.push{margin-left:auto}main{max-width:1160px;padding:36px 28px;margin:auto;animation:fade .35s}button,textarea,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:var(--tile);padding:10px 16px;border-radius:11px;max-width:100%}textarea,input{width:100%;margin:8px 0 16px}textarea{min-height:172px;resize:vertical}button{cursor:pointer;font-size:14px;font-weight:600;transition:.18s}button:hover{transform:translateY(-2px);border-color:#6366f1}.primary{color:var(--tile);background:var(--ink);padding:13px 23px}.active,small,mark{color:var(--accent);background:var(--soft);border-color:transparent}small,mark{padding:5px 10px;border-radius:8px;font-weight:600}nav{gap:5px;margin-bottom:25px}nav button{background:transparent;border-color:transparent;color:var(--mut)}section{background:var(--tile);border:1px solid var(--line);padding:26px;border-radius:20px;margin-bottom:18px;overflow:auto;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:20px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}h1,h2,h3{line-height:1.16;letter-spacing:-.045em;margin:10px 0 20px}h1{font-size:clamp(32px,4vw,48px)}h2{font-size:30px}p,label,footer{color:var(--mut)}footer{text-align:center;font-size:13px;padding:16px}a,b{color:var(--accent)}.hero{padding:65px 0}.hero h1{font-size:clamp(42px,6vw,78px)}.hero p{max-width:490px;font-size:18px;margin-bottom:30px}.ring{margin:25px auto;width:190px;height:190px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#6366f1 var(--v),var(--line) 0)}.ring span{display:grid;place-items:center;border-radius:50%;background:var(--tile);width:158px;height:158px;font:bold 40px Arial;letter-spacing:-2px}.bar{height:8px;background:#6366f1;border-radius:6px;margin:6px 0 14px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}#err{color:#ef4444}hr{border:0;border-top:1px solid var(--line);margin:20px 0}@keyframes fade{from{opacity:.2;transform:translateY(5px)}}@media(max-width:780px){.grid{display:block}main{padding:20px 14px}section{padding:18px}header{gap:6px}button{padding:9px}.hero{padding:20px 0}}
+</style>
+<header></header><main></main><footer></footer>
+<script>
+const demo=false,weights=null;
+let en=false,$=s=>document.querySelector(s),L=(a,b)=>en?b:a,E=s=>String(s??'').replace(/[&<>"']/g,x=>'&#'+x.charCodeAt(0)+';'),token=sessionStorage.token||'',email=sessionStorage.email||'',page=demo?4:token?3:0,rows=[],r,lang='auto',tab=0,from='',to='',filter='',scores=[],votes=[];
+const names=()=> (en?'Welcome|Sign in|Register|Overview|Text|URL|Headline|Result|Details|Language cues|Evidence|Similar|Sentiment|Batch|Lens AI|Conversations|History|Favorites|Analytics|Models|Reports|Profile|Settings|Help|Admin':'Karşılama|Giriş yap|Kayıt ol|Genel bakış|Metin|URL|Başlık|Sonuç|Detaylar|Şüpheli ifadeler|Kanıt|Benzerler|Duygu|Toplu analiz|Lens AI|Sohbetler|Geçmiş|Favoriler|İstatistikler|Modeller|Raporlar|Profil|Ayarlar|Yardım|Yönetim').split('|')
+const btn=(s,a,c='')=>'<button class="'+c+'" onclick="'+a+'">'+s+'</button>',go=(i,s=names()[i],c='')=>btn(s,'show('+i+')',c|| (i==page?'active':'')),nav=ids=>'<nav>'+ids.map(i=>go(i)).join('')+'</nav>',box=s=>'<section>'+s+'</section>',row=s=>'<div class=row>'+s+'</div>',pct=p=>(100*p).toFixed(1)+'%',title=s=>'<h1>'+s+'</h1>',status=x=>({unknown:L('Doğrulanamadı','Unverified'),supported:L('Kart destekliyor','Card supports'),contradicted:L('Kartla çelişiyor','Contradicted')})[x.status],opts=(a,v)=>a.map(x=>'<option '+(v==x?'selected':'')+'>'+E(x)+'</option>').join('')
+async function api(path,data){
+ let res=await fetch('/'+path,{method:data?'POST':'GET',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(data)})
+ if(!res.ok){if(res.status===401&&page>2)logout();throw Error(res.status+' · '+JSON.stringify((await res.json()).detail))}
+ return path.startsWith('report/')?res.blob():res.json()
+}
+function logout(){sessionStorage.clear();token=email='';rows=[];r=null;show(0)}
+async function auth(){let a=await api(page==1?'login':'register',{email:$('#email').value,password:$('#pwd').value});sessionStorage.token=token=a.token;sessionStorage.email=email=a.email;await reload();show(3)}
+async function reload(){if(!demo&&token){rows=await api('history');r=rows.find(x=>x.id==r?.id)||rows[0];scores=await api('models');votes=(await api('statistics')).votes}}
+function offline(text){
+ let l=lang=='auto'?(/[çşğıüö]|\bbir\b/i.test(text)?'tr':'en'):lang,m=weights[l],t=text.toLowerCase().match(/[\p{L}\p{N}_]{2,}/gu)||[],v=new Map()
+ for(let w of t.concat(t.slice(1).map((w,i)=>t[i]+' '+w)))if(Object.hasOwn(m.v,w))v.set(w,(v.get(w)||0)+1)
+ let a=[...v].map(([w,n])=>[w,(1+Math.log(n))*m.v[w][0],m.v[w][1]]),norm=Math.sqrt(a.reduce((s,x)=>s+x[1]**2,0))||1,impact=a.map(([w,n,c])=>[w,n*c/norm]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])),risk=1/(1+Math.exp(-m.b-impact.reduce((s,x)=>s+x[1],0)))
+ return {text,lang:l,risk,model:l+' / LR · '+v.size+' n-gram',flags:text.match(/şok|skandal|breaking|secret|!!!/gi)||[],impact:Object.fromEntries(impact.slice(0,7)),status:'unknown',sources:[],summary:text.slice(0,400),uncertainty:1-Math.abs(2*risk-1),keywords:t.slice(0,6),category:'—',sentiment:'—',similar:[]}
+}
+async function submitNews(){
+ let text=$('#news').value.trim();if(text.length<3)throw Error(L('En az 3 karakter','Minimum 3 characters'))
+ $('#run').disabled=true
+ try{let item={text,lang,mode:page==6?'title':'text'}
+ if(demo)r=offline(text)
+ else{let res=page==5?await api('analyze-url',{url:text,lang}):page==13?await api('batch-predict',text.split('\n').filter(x=>x.trim()).map(text=>({...item,text}))):await api('analyze',item);r=Array.isArray(res)?res.at(-1):res;await reload()}
+ show(page==13?16:7)}finally{if($('#run'))$('#run').disabled=false}
+}
+function example(){ $('#news').value=page==5?'https://science.nasa.gov/earth/facts/':L("Dünya'nın iki doğal uydusu vardır","Earth has two natural satellites")}
+function list(a){return a.map(x=>box(row('<small>'+E(x.category)+'</small>'+E(x.created.slice(0,10))+'<strong class=push>'+pct(x.risk)+'</strong>')+'<p>'+E(x.text.slice(0,165))+'</p>'+row(btn(L('İncele','Open'),'openRow('+x.id+')')+btn(x.favorite?'★':'☆','fav('+x.id+')')+btn('↓ PDF','pdf('+x.id+')')))).join('')||box(L('Henüz kayıt yok.','No records yet.'))}
+function openRow(id){r=rows.find(x=>x.id==id);show(7)}
+async function fav(id){await api('favorite',{id});await reload();show(page)}
+async function vote(rating){await api('feedback',{id:r.id,rating});await reload();$('#err').textContent=L('Kaydedildi','Saved')}
+function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+async function pdf(id){download(await api('report/'+id),'TruthLens-'+id+'.pdf')}
+async function ask(){let res=await api('chat',{question:$('#question').value,id:r.id,lang:en?'en':'tr'});$('#reply').textContent=res.answer}
+function selected(){return rows.filter(x=>(!from||x.created.slice(0,10)>=from)&&(!to||x.created.slice(0,10)<=to)&&(!filter||filter==x.category))}
+function bars(a){let m=new Map;for(let v of a)m.set(v,(m.get(v)||0)+1);return [...m].sort((a,b)=>b[1]-a[1]).slice(0,20).map(([k,v])=>E(k)+' · '+v+'<div class=bar style="width:'+100*v/Math.max(...m.values())+'%"></div>').join('')||'—'}
+function table(){return box(L('TR SVM · yalnızca Teyit test satırlarında makro F1 0,559. Kaynak etkisi yüksek.','TR SVM · Teyit subset macro F1 0.559. Source bias risk.')+'<table><tr><th>Model</th><th>n</th><th>Val F1 (M)</th><th>Test F1 (M)</th><th>AUC</th><th>ms</th></tr>'+scores.map(s=>'<tr><td>'+E(s.lang+' / '+s.model)+'</td><td>'+s.n+'</td>'+[s.valid_macro,s.test_macro,s.auc,s.test_ms].map(v=>'<td>'+v.toFixed(3)+'</td>').join('')+'</tr>').join('')+'</table>')}
+function dash(){
+ let a=selected(),n=a.length,h=a.filter(x=>x.risk>=.5).length,avg=k=>a.reduce((s,x)=>s+x[k],0)/(n||1),labels=(en?'Overview|News|Sources|Words|Models|Activity':'Özet|Haberler|Kaynaklar|Kelimeler|Modeller|Etkinlik').split('|')
+ return row(labels.map((s,i)=>btn(s,'tab='+i+';show(18)',tab==i?'active':'')).join(''))+'<br>'+row('<input style="width:165px;margin:0" type=date value="'+from+'" onchange="from=this.value;show(18)"><input style="width:165px;margin:0" type=date value="'+to+'" onchange="to=this.value;show(18)"><select onchange="filter=this.value;show(18)">'+opts(['',...new Set(rows.map(x=>x.category))],filter)+'</select>'+btn('↓ JSON',"download(new Blob([JSON.stringify(tab==4?scores:selected())]),'analysis.json')"))+'<br><div class=cards>'+[n,h,pct(h/(n||1)),pct(avg('risk')),avg('ms').toFixed(1)+' ms'].map((v,i)=>box('<label>'+[L('Analiz','Analyses'),L('Şüpheli','Flagged'),'≥ 50%',L('Ort. risk','Mean risk'),L('Süre','Latency')][i]+'</label><h2>'+v+'</h2>')).join('')+'</div>'+(tab==4?table():box('<h3>'+labels[tab]+'</h3>'+bars([a.map(x=>x.category),a.map(x=>x.created.slice(0,10)).sort(),a.map(x=>x.url?new URL(x.url).hostname:'Text'),a.flatMap(x=>x.keywords),[],votes.filter(v=>a.some(x=>x.id==v[0])).map(v=>'Feedback '+v[1])][tab])+(tab==3?'<hr>'+bars(a.flatMap(x=>x.flags)):'')))+(tab==1?list(a):'')
+}
+async function show(i){
+ page=i;let N=names(),m=$('main'),s='',P=L('Analizi başlat','Run analysis')
+ $('header').innerHTML='<strong><i></i> TruthLens AI</strong>'+(demo?'<small>DEMO · OFFLINE</small>':token?go(3)+go(4,L('Analiz','Analyze'))+go(16)+go(18)+go(14):'')+'<span class=push></span>'+btn(en?'TR':'EN','en=!en;show(page)')+btn('◐',"document.body.classList.toggle('dark')")+(demo?'':token?go(21,'◎ '+N[21]):go(1)+go(2,N[2],'primary'))
+ $('footer').textContent=L('Araştırma prototipi · Model puanı doğruluk kanıtı değildir.','Research prototype · A prediction is not proof.')
+ m.innerHTML='<p id=err></p>'
+ if(i==0)s='<div class="grid hero"><div><small>TR / EN　 ·　 NLP</small><h1>'+L('Haberi oku.<br><b>İddiayı sorgula.</b>','Read the news.<br><b>Check the claim.</b>')+'</h1><p>'+L('Dilin verdiği ipuçlarını incele. Modelin tahminini kaynakların söyledikleriyle karşılaştır.','Inspect language cues and compare model signals with source evidence.')+'</p>'+go(2,L('Ücretsiz başla →','Get started →'),'primary')+'</div>'+box('<h2>'+L('İki ayrı değerlendirme','Two separate checks')+'</h2><hr><b>01　 /　 ML</b><p>'+L('Başlıktaki sözcüklerin tahmine etkisi','How headline words affect a prediction')+'</p><hr><b>02　 /　 '+N[10]+'</b><p>'+L('Kaynak kartıyla birebir eşleşme','Exact match with a reference card')+'</p>')+'</div>'
+ else if(i<3)s='<div style="max-width:440px;margin:40px auto">'+box(title(N[i])+'<label>Email<input id=email type=email></label><label>'+L('Şifre · en az 8 karakter','Password · 8+ characters')+'<input type=password id=pwd></label>'+row(btn(N[i],'auth()','primary')+go(3-i)))+'</div>'
+ else if(i==3)s=title(N[i])+nav([4,5,6,13,17,19,20])+dash()
+ else if([4,5,6,13].includes(i))s=title(L('Haber analizi','News analysis'))+nav(demo?[4,6]:[4,5,6,13])+'<div class=grid>'+box(row('<h3>'+N[i]+'</h3><select class=push onchange="lang=this.value">'+opts(['auto','tr','en'],lang)+'</select>')+'<textarea id=news maxlength=250000 placeholder="'+(i==13?L('Her satıra bir haber · en fazla 25','One item per line · max 25'):i==5?'https://…':L('İncelemek istediğin metni buraya yapıştır…','Paste a claim here…'))+'"></textarea>'+row(btn(L('Örnek yükle','Example'),'example()')+'<button id=run class="primary push" onclick="submitNews()">'+P+' →</button>'))+box('<small>'+L('Yöntem','Method')+'</small><h2>TF-IDF × ML</h2><p>'+L('Model, haber dilinin eğitim örneklerine benzerliğini puanlar. Başlıklar için sonuç ön değerlendirmedir.','The score reflects language patterns. Headline results are preliminary.')+'</p><hr>'+ (demo?L('Çevrimdışı demo · Gerçek LR katsayıları, örnek metin, kanıt araması kapalı.','Offline demo · trained LR, sample text, evidence disabled.'):i==5?'HTTPS · science.nasa.gov / www.nasa.gov / www.bbc.com':L('Kanıt araması üç NASA kartıyla sınırlı.','Evidence limited to three NASA cards.')) )+'</div>'
+ else if((i>=7&&i<=12)||i==14){
+ if(!r)return show(4)
+ let effect=Object.entries(r.impact).map(([k,v])=>E(k)+'　'+v.toFixed(3)+'<div class=bar style="background:'+(v>0?'#ef4444':'#22c55e')+';width:'+Math.abs(v)*100/Math.max(...Object.values(r.impact).map(Math.abs))+'%"></div>').join('')
+ let refs=r.sources.map(e=>'<p>'+E(e.text)+'<br><a target=_blank rel=noopener href="'+E(e.url)+'">'+E(e.url)+'</a></p>').join('')
+ let evidence='<h3>'+N[10]+'</h3><h2 style="color:'+(r.status=='unknown'?'#d38a09':r.status=='supported'?'#22c55e':'#ef4444')+'">'+status(r)+'</h2>'+L('Yayıncı puanlanmadı. Benzer içerik kanıt sayılmaz.','Publisher unrated. Similarity is not proof.')+refs
+ s=title(N[i])+nav(demo?[4,7,8,9]:[7,8,9,10,11,12,14])+box('<small>'+E(r.model)+'</small><p>'+E(r.summary)+'</p>')
+ if(i==7)s+='<div class=grid>'+box('<h3>'+L('Model risk puanı','Model risk score')+'</h3><div class=ring style="--v:'+pct(r.risk)+'"><span>'+pct(r.risk)+'</span></div>'+L('Karar sınırına yakınlık','Boundary proximity')+' · '+pct(r.uncertainty))+box(evidence+'<hr>'+row(demo?go(4):btn('↓ PDF','pdf(r.id)')+btn('★','fav(r.id)')+btn('+1','vote(1)')+btn('−1','vote(-1)')) )+'</div>'
+ if(i==8)s+=box(E(r.category)+' · '+E(r.keywords.join(' / '))+'<hr>'+L('Sözcük etkisi','Word impact')+' · '+(demo?'logit':'Δp')+'<p>'+effect+'</p>')
+ if(i==9)s+=box('Clickbait · '+String(r.clickbait??!!r.flags.length)+'<hr>'+r.flags.map(x=>'<mark>'+E(x)+'</mark>').join(' ')+ '<p>'+E(r.text)+'</p>')
+ if(i==10)s+=box(evidence+'<hr>'+E(r.url))
+ if(i==11)s+=box(r.similar.map(x=>pct(x.score)+' · '+E(x.text)).join('<hr>')||'—')
+ if(i==12)s+=box('<h2>'+E(r.sentiment)+'</h2>'+L('Sözlük tabanlı ton tahmini','Dictionary-based tone estimate'))
+ if(i==14)s+=box('<input id=question placeholder="'+L('Bu haber neden şüpheli?','Why is this suspicious?')+'">'+row(btn(L('Sor','Ask'),'ask()','primary')+go(15))+'<p id=reply></p>')
+ }
+ else if(i==15)s=title(N[i])+(await api('chats')).map(x=>box('<b>#'+x.analysis_id+'　'+E(x.question)+'</b><p>'+E(x.answer)+'</p>'+btn('↗','openRow('+x.analysis_id+')'))).join('')
+ else if([16,17,20].includes(i))s=title(N[i])+nav([16,17,20,15])+list(rows.filter(x=>i!=17||x.favorite))
+ else if(i==18)s=title(N[i])+dash()
+ else if(i==19)s=title(N[i])+table()
+ else {s=title(N[i])+nav([21,22,23,24]);s+=box(i==21?E(email)+'<hr>'+btn(L('Çıkış','Sign out'),'logout()'):i==22?$('header').querySelector('.push').nextElementSibling.outerHTML+btn('◐',"document.body.classList.toggle('dark')"):i==23?L('Metni seç, dilini belirt ve analizi başlat. Geçmişten bir kaydı açarak Lens AI ile incele.','Choose text and language. Analyze, then open a record to chat.')+'<hr><a href=/docs>API ↗</a>':E(JSON.stringify(await api('admin').catch(()=>L('Yetki gerekli','Restricted')))))}
+ m.innerHTML='<p id=err></p>'+s;scrollTo(0,0)
+}
+window.onunhandledrejection=e=>{$('#err').textContent=e.reason.message;scrollTo(0,0)}
+reload().then(()=>show(page)).catch(()=>logout())
+</script></html>

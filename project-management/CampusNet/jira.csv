@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Keşif,Task,0,8,
+Kablolama,Task,8,9,1
+Cihaz ayarı,Task,8,4,1
+Kapsama testi,Task,17,8,"2,3"
+Devir,Task,25,4,4

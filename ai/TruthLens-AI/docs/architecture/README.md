@@ -1,0 +1,2 @@
+# Bileşenler
+Tek işlemde çalışan HTTP servisi ve ayrı eğitim hattı kullanılır. Varsayılan tahmin iş yükü iki SVM ve bir LR ile karşılanır. Kimlik, hız sınırı ve sahiplik filtreleri backend/app.py içinde. SQLAlchemy Core ilişkileri database/schema.py içinde. Veri akışı ve kaynak bağımlılıkları ../diagrams altında. Erişim gerektiren dış servisler yalnızca kullanıcı seçtiğinde çağrılır. Uygulama kökten başlatılmalıdır.

@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    8.605,
+    27.383,
+    89.869,
+    60.556,
+    31.764
+  ],
+  "unit": "puan",
+  "method": "Ağırlıklı toplam",
+  "note": "İlk iki ölçüt fayda, üçüncü maliyet. Min–maks normalizasyonu sonrası ağırlıklar [45, 35, 20]. İlk sırada C. İlk ölçütten maliyete 10 puan aktarınca lider C.",
+  "flow": [
+    "Kalite",
+    "Teslimat",
+    "Maliyet",
+    "Sıralama"
+  ],
+  "starts": []
+}

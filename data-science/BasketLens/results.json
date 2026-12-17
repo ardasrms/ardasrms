@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    752.501,
+    780.835,
+    791.05,
+    777.47,
+    735.34
+  ],
+  "unit": "sepet TL",
+  "method": "sepet TL · medyan",
+  "note": "Beş grupta 100’er gözlem. Sıralı dizinin ortası raporlanır. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "medyan",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

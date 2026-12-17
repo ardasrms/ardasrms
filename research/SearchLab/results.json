@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "Önerisiz",
+    "Önerili"
+  ],
+  "values": [
+    27.855,
+    22.946
+  ],
+  "unit": "saniye",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = -4.91 saniye. Normal yaklaşımla %95 güven aralığı [-7.00, -2.82]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

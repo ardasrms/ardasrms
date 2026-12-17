@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "Pilot kapsamı",
+    "Okuyucu kurulumu",
+    "Bakiye servisi",
+    "Geçiş testi",
+    "Pilot başlangıcı"
+  ],
+  "values": [
+    5.0,
+    11.0,
+    8.0,
+    11.0,
+    6.0
+  ],
+  "unit": "gün",
+  "method": "Kritik yol · Gantt",
+  "note": "2 ve 3 paralel, 4 ikisini bekler. Kritik yol 1 → 2 → 4 → 5. En erken bitiş 33. gün. Paralel kolların süre farkı 3 gün. Kaynak kısıtı yok varsayıldı.",
+  "flow": [
+    "Pilot kapsamı",
+    "Okuyucu kurulumu / Bakiye servisi",
+    "Geçiş testi",
+    "Pilot başlangıcı"
+  ],
+  "starts": [
+    0,
+    5,
+    5,
+    16,
+    27
+  ]
+}

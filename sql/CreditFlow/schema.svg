@@ -1,0 +1,83 @@
+<svg width="586pt" height="142pt"
+ viewBox="0.00 0.00 586.00 142.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 138)">
+<title>G</title>
+<!-- product -->
+<g id="node1" class="node">
+<title>product</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M18.5,-76.5C18.5,-76.5 112.5,-76.5 112.5,-76.5 118.5,-76.5 124.5,-82.5 124.5,-88.5 124.5,-88.5 124.5,-108.5 124.5,-108.5 124.5,-114.5 118.5,-120.5 112.5,-120.5 112.5,-120.5 18.5,-120.5 18.5,-120.5 12.5,-120.5 6.5,-114.5 6.5,-108.5 6.5,-108.5 6.5,-88.5 6.5,-88.5 6.5,-82.5 12.5,-76.5 18.5,-76.5"/>
+<text text-anchor="middle" x="38.5" y="-95.4" font-family="Arial" font-size="12.00">product</text>
+<polyline fill="none" stroke="#a7a7ae" points="70.5,-76.5 70.5,-120.5 "/>
+<text text-anchor="start" x="82.5" y="-101.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="82.5" y="-88.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- requirement -->
+<g id="node3" class="node">
+<title>requirement</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M179,-26.5C179,-26.5 362,-26.5 362,-26.5 368,-26.5 374,-32.5 374,-38.5 374,-38.5 374,-58.5 374,-58.5 374,-64.5 368,-70.5 362,-70.5 362,-70.5 179,-70.5 179,-70.5 173,-70.5 167,-64.5 167,-58.5 167,-58.5 167,-38.5 167,-38.5 167,-32.5 173,-26.5 179,-26.5"/>
+<text text-anchor="middle" x="211" y="-45.4" font-family="Arial" font-size="12.00">requirement</text>
+<polyline fill="none" stroke="#a7a7ae" points="255,-26.5 255,-70.5 "/>
+<text text-anchor="start" x="267" y="-51.9" font-family="Arial" font-size="12.00">PK product_id FK</text>
+<text text-anchor="start" x="267" y="-38.9" font-family="Arial" font-size="12.00">PK doc FK</text>
+</g>
+<!-- product&#45;&gt;requirement -->
+<g id="edge1" class="edge">
+<title>product&#45;&gt;requirement</title>
+<path fill="none" stroke="#87878d" d="M124.67,-84.17C139.88,-80.43 156.68,-76.29 173.29,-72.2"/>
+<polygon fill="#87878d" stroke="#87878d" points="174.12,-74.34 179.89,-70.57 173.03,-69.92 174.12,-74.34"/>
+</g>
+<!-- application -->
+<g id="node4" class="node">
+<title>application</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M191,-89.5C191,-89.5 350,-89.5 350,-89.5 356,-89.5 362,-95.5 362,-101.5 362,-101.5 362,-121.5 362,-121.5 362,-127.5 356,-133.5 350,-133.5 350,-133.5 191,-133.5 191,-133.5 185,-133.5 179,-127.5 179,-121.5 179,-121.5 179,-101.5 179,-101.5 179,-95.5 185,-89.5 191,-89.5"/>
+<text text-anchor="middle" x="220.5" y="-108.4" font-family="Arial" font-size="12.00">application</text>
+<polyline fill="none" stroke="#a7a7ae" points="262,-89.5 262,-133.5 "/>
+<text text-anchor="start" x="274" y="-114.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="274" y="-101.9" font-family="Arial" font-size="12.00">product_id FK</text>
+</g>
+<!-- product&#45;&gt;application -->
+<g id="edge3" class="edge">
+<title>product&#45;&gt;application</title>
+<path fill="none" stroke="#87878d" d="M124.67,-102.23C139.43,-103.17 155.7,-104.21 171.84,-105.25"/>
+<polygon fill="#87878d" stroke="#87878d" points="172.11,-107.54 178.74,-105.69 172.4,-103 172.11,-107.54"/>
+</g>
+<!-- document -->
+<g id="node2" class="node">
+<title>document</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 119,-0.5 119,-0.5 125,-0.5 131,-6.5 131,-12.5 131,-12.5 131,-32.5 131,-32.5 131,-38.5 125,-44.5 119,-44.5 119,-44.5 12,-44.5 12,-44.5 6,-44.5 0,-38.5 0,-32.5 0,-32.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="38.5" y="-19.4" font-family="Arial" font-size="12.00">document</text>
+<polyline fill="none" stroke="#a7a7ae" points="77,-0.5 77,-44.5 "/>
+<text text-anchor="start" x="89" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="89" y="-12.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- document&#45;&gt;requirement -->
+<g id="edge2" class="edge">
+<title>document&#45;&gt;requirement</title>
+<path fill="none" stroke="#87878d" d="M131.01,-30.76C140.44,-31.97 150.36,-33.24 160.38,-34.52"/>
+<polygon fill="#87878d" stroke="#87878d" points="160.24,-36.8 166.98,-35.37 160.82,-32.29 160.24,-36.8"/>
+</g>
+<!-- submission -->
+<g id="node5" class="node">
+<title>submission</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M422,-19.5C422,-19.5 566,-19.5 566,-19.5 572,-19.5 578,-25.5 578,-31.5 578,-31.5 578,-77.5 578,-77.5 578,-83.5 572,-89.5 566,-89.5 566,-89.5 422,-89.5 422,-89.5 416,-89.5 410,-83.5 410,-77.5 410,-77.5 410,-31.5 410,-31.5 410,-25.5 416,-19.5 422,-19.5"/>
+<text text-anchor="middle" x="452.5" y="-51.4" font-family="Arial" font-size="12.00">submission</text>
+<polyline fill="none" stroke="#a7a7ae" points="495,-19.5 495,-89.5 "/>
+<text text-anchor="start" x="507" y="-70.9" font-family="Arial" font-size="12.00">PK app FK</text>
+<text text-anchor="start" x="507" y="-57.9" font-family="Arial" font-size="12.00">PK doc FK</text>
+<text text-anchor="start" x="507" y="-44.9" font-family="Arial" font-size="12.00">PK rev</text>
+<text text-anchor="start" x="507" y="-31.9" font-family="Arial" font-size="12.00">valid</text>
+</g>
+<!-- document&#45;&gt;submission -->
+<g id="edge5" class="edge">
+<title>document&#45;&gt;submission</title>
+<path fill="none" stroke="#87878d" d="M131.13,-14.77C193.66,-8.81 290.9,-3.55 374,-16.5 383.67,-18.01 393.62,-20.16 403.47,-22.69"/>
+<polygon fill="#87878d" stroke="#87878d" points="403.05,-24.93 409.92,-24.4 404.22,-20.54 403.05,-24.93"/>
+</g>
+<!-- application&#45;&gt;submission -->
+<g id="edge4" class="edge">
+<title>application&#45;&gt;submission</title>
+<path fill="none" stroke="#87878d" d="M357.14,-89.46C372.26,-85.57 388.05,-81.51 403.28,-77.59"/>
+<polygon fill="#87878d" stroke="#87878d" points="404.05,-79.74 409.78,-75.92 402.91,-75.33 404.05,-79.74"/>
+</g>
+</g>
+</svg>

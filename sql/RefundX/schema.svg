@@ -1,0 +1,77 @@
+<svg width="649pt" height="130pt"
+ viewBox="0.00 0.00 649.00 129.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 125.5)">
+<title>G</title>
+<!-- buyer -->
+<g id="node1" class="node">
+<title>buyer</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-74.5C12,-74.5 97,-74.5 97,-74.5 103,-74.5 109,-80.5 109,-86.5 109,-86.5 109,-98.5 109,-98.5 109,-104.5 103,-110.5 97,-110.5 97,-110.5 12,-110.5 12,-110.5 6,-110.5 0,-104.5 0,-98.5 0,-98.5 0,-86.5 0,-86.5 0,-80.5 6,-74.5 12,-74.5"/>
+<text text-anchor="middle" x="27.5" y="-89.4" font-family="Arial" font-size="12.00">buyer</text>
+<polyline fill="none" stroke="#a7a7ae" points="55,-74.5 55,-110.5 "/>
+<text text-anchor="start" x="67" y="-89.4" font-family="Arial" font-size="12.00">PK id</text>
+</g>
+<!-- orders -->
+<g id="node2" class="node">
+<title>orders</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M157,-64C157,-64 281,-64 281,-64 287,-64 293,-70 293,-76 293,-76 293,-109 293,-109 293,-115 287,-121 281,-121 281,-121 157,-121 157,-121 151,-121 145,-115 145,-109 145,-109 145,-76 145,-76 145,-70 151,-64 157,-64"/>
+<text text-anchor="middle" x="174" y="-89.4" font-family="Arial" font-size="12.00">orders</text>
+<polyline fill="none" stroke="#a7a7ae" points="203,-64 203,-121 "/>
+<text text-anchor="start" x="215" y="-102.4" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="215" y="-89.4" font-family="Arial" font-size="12.00">buyer_id FK</text>
+<text text-anchor="start" x="215" y="-76.4" font-family="Arial" font-size="12.00">day</text>
+</g>
+<!-- buyer&#45;&gt;orders -->
+<g id="edge1" class="edge">
+<title>buyer&#45;&gt;orders</title>
+<path fill="none" stroke="#87878d" d="M109.16,-92.5C118.56,-92.5 128.53,-92.5 138.45,-92.5"/>
+<polygon fill="#87878d" stroke="#87878d" points="138.47,-94.78 144.97,-92.5 138.47,-90.23 138.47,-94.78"/>
+</g>
+<!-- line_item -->
+<g id="node4" class="node">
+<title>line_item</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M341,-29C341,-29 472,-29 472,-29 478,-29 484,-35 484,-41 484,-41 484,-74 484,-74 484,-80 478,-86 472,-86 472,-86 341,-86 341,-86 335,-86 329,-80 329,-74 329,-74 329,-41 329,-41 329,-35 335,-29 341,-29"/>
+<text text-anchor="middle" x="365.5" y="-54.4" font-family="Arial" font-size="12.00">line_item</text>
+<polyline fill="none" stroke="#a7a7ae" points="402,-29 402,-86 "/>
+<text text-anchor="start" x="414" y="-67.4" font-family="Arial" font-size="12.00">PK ord FK</text>
+<text text-anchor="start" x="414" y="-54.4" font-family="Arial" font-size="12.00">PK sku FK</text>
+<text text-anchor="start" x="414" y="-41.4" font-family="Arial" font-size="12.00">amount</text>
+</g>
+<!-- orders&#45;&gt;line_item -->
+<g id="edge2" class="edge">
+<title>orders&#45;&gt;line_item</title>
+<path fill="none" stroke="#87878d" d="M293.05,-78.72C302.7,-76.9 312.64,-75.02 322.44,-73.17"/>
+<polygon fill="#87878d" stroke="#87878d" points="322.89,-75.4 328.86,-71.96 322.05,-70.93 322.89,-75.4"/>
+</g>
+<!-- product -->
+<g id="node3" class="node">
+<title>product</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M172,-0.5C172,-0.5 266,-0.5 266,-0.5 272,-0.5 278,-6.5 278,-12.5 278,-12.5 278,-32.5 278,-32.5 278,-38.5 272,-44.5 266,-44.5 266,-44.5 172,-44.5 172,-44.5 166,-44.5 160,-38.5 160,-32.5 160,-32.5 160,-12.5 160,-12.5 160,-6.5 166,-0.5 172,-0.5"/>
+<text text-anchor="middle" x="192" y="-19.4" font-family="Arial" font-size="12.00">product</text>
+<polyline fill="none" stroke="#a7a7ae" points="224,-0.5 224,-44.5 "/>
+<text text-anchor="start" x="236" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="236" y="-12.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- product&#45;&gt;line_item -->
+<g id="edge3" class="edge">
+<title>product&#45;&gt;line_item</title>
+<path fill="none" stroke="#87878d" d="M278.18,-33.48C292.1,-36.1 307.22,-38.96 322.03,-41.75"/>
+<polygon fill="#87878d" stroke="#87878d" points="321.99,-44.06 328.8,-43.03 322.84,-39.59 321.99,-44.06"/>
+</g>
+<!-- refund -->
+<g id="node5" class="node">
+<title>refund</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M532,-29C532,-29 629,-29 629,-29 635,-29 641,-35 641,-41 641,-41 641,-74 641,-74 641,-80 635,-86 629,-86 629,-86 532,-86 532,-86 526,-86 520,-80 520,-74 520,-74 520,-41 520,-41 520,-35 526,-29 532,-29"/>
+<text text-anchor="middle" x="549" y="-54.4" font-family="Arial" font-size="12.00">refund</text>
+<polyline fill="none" stroke="#a7a7ae" points="578,-29 578,-86 "/>
+<text text-anchor="start" x="590" y="-67.4" font-family="Arial" font-size="12.00">PK ord</text>
+<text text-anchor="start" x="590" y="-54.4" font-family="Arial" font-size="12.00">PK sku</text>
+<text text-anchor="start" x="590" y="-41.4" font-family="Arial" font-size="12.00">paid</text>
+</g>
+<!-- line_item&#45;&gt;refund -->
+<g id="edge4" class="edge">
+<title>line_item&#45;&gt;refund</title>
+<path fill="none" stroke="#87878d" d="M484.19,-57.5C493.95,-57.5 503.86,-57.5 513.43,-57.5"/>
+<polygon fill="#87878d" stroke="#87878d" points="513.49,-59.78 519.99,-57.5 513.49,-55.23 513.49,-59.78"/>
+</g>
+</g>
+</svg>

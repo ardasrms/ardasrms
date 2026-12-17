@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "mağaza 0",
+    "mağaza 1",
+    "mağaza 2",
+    "mağaza 3",
+    "mağaza 4"
+  ],
+  "values": [
+    121213154.0,
+    119441404.0,
+    91006543.0,
+    96014394.0,
+    102226123.0
+  ],
+  "unit": "TL",
+  "method": "Spark SQL · SUM / mağaza",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "mağaza",
+    "SUM",
+    "NumPy"
+  ],
+  "starts": []
+}

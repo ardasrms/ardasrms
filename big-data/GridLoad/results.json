@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "bölge 0",
+    "bölge 1",
+    "bölge 2",
+    "bölge 3",
+    "bölge 4"
+  ],
+  "values": [
+    117407350.0,
+    120433435.0,
+    99119755.0,
+    93930165.0,
+    98979272.0
+  ],
+  "unit": "kWh",
+  "method": "Spark SQL · SUM / bölge",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "bölge",
+    "SUM",
+    "NumPy"
+  ],
+  "starts": []
+}

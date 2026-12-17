@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "kanal 0",
+    "kanal 1",
+    "kanal 2",
+    "kanal 3",
+    "kanal 4"
+  ],
+  "values": [
+    121215668.0,
+    119445993.0,
+    91014454.0,
+    96037047.0,
+    102189059.0
+  ],
+  "unit": "MB",
+  "method": "Spark SQL · SUM / kanal",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "kanal",
+    "SUM",
+    "NumPy"
+  ],
+  "starts": []
+}

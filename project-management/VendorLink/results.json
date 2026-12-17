@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "Kapsam",
+    "Portal geliştirme",
+    "Veri aktarımı",
+    "Tedarikçi kabulü",
+    "Yayın"
+  ],
+  "values": [
+    4.0,
+    3.0,
+    7.0,
+    10.0,
+    4.0
+  ],
+  "unit": "gün",
+  "method": "Kritik yol · Gantt",
+  "note": "2 ve 3 paralel, 4 ikisini bekler. Kritik yol 1 → 3 → 4 → 5. En erken bitiş 25. gün. Paralel kolların süre farkı 4 gün. Kaynak kısıtı yok varsayıldı.",
+  "flow": [
+    "Kapsam",
+    "Portal geliştirme / Veri aktarımı",
+    "Tedarikçi kabulü",
+    "Yayın"
+  ],
+  "starts": [
+    0,
+    4,
+    4,
+    11,
+    21
+  ]
+}

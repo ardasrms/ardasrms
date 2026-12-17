@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Yer teslimi,Task,0,6,
+Mağaza kurulumu,Task,6,11,1
+Ürün temini,Task,6,7,1
+Kontrol turu,Task,17,9,"2,3"
+Açılış,Task,26,8,4

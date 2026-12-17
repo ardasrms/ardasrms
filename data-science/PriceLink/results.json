@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    0.828,
+    0.818,
+    0.879,
+    0.807,
+    0.827
+  ],
+  "unit": "r",
+  "method": "talep · korelasyon",
+  "note": "Beş grupta 100’er gözlem. x ile y arasında Pearson katsayısı hesaplanır. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "korelasyon",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

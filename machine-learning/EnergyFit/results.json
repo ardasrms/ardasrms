@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    12.155,
+    11.378,
+    11.756,
+    12.023,
+    11.308
+  ],
+  "unit": "MAE",
+  "method": "RandomForestRegressor",
+  "note": "Girdiler 0–100 endeksli. İlk 600 kayıt eğitim, kalan 200 kayıt beş eşit test dilimi. Ortalama mutlak hata 11.72 MAE. Hedef sentetik bağıntıdan üretildi. Gerçek doğrulama gerekir.",
+  "flow": [
+    "Endeks",
+    "600 / 200",
+    "Forest",
+    "MAE"
+  ],
+  "starts": []
+}

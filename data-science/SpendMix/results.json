@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    21.162,
+    19.729,
+    20.285,
+    20.024,
+    18.801
+  ],
+  "unit": "%",
+  "method": "harcama TL · pay",
+  "note": "Beş grupta 100’er gözlem. Grup toplamı genel toplama bölünür. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "pay",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

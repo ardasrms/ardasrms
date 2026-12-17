@@ -1,0 +1,22 @@
+{
+  "labels": [
+    "Elektronik",
+    "Tekstil",
+    "Mutfak"
+  ],
+  "values": [
+    85.0,
+    85.0,
+    70.0
+  ],
+  "unit": "%",
+  "method": "TF-IDF + Multinomial NB",
+  "note": "Sınıf başına 60 eğitim ve 20 test mesajı. Yakalama oranı = doğru tanınan / ilgili sınıftaki mesajlar. Genel doğruluk %80.0. Ortak sözcük havuzu sonucu iyimser kılabilir.",
+  "flow": [
+    "Metin",
+    "TF-IDF",
+    "Bayes",
+    "Sınıf"
+  ],
+  "starts": []
+}

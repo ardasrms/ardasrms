@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "Şube envanteri",
+    "Terminal kurulumu",
+    "Personel eğitimi",
+    "Geçiş provası",
+    "Şube açılışı"
+  ],
+  "values": [
+    7.0,
+    11.0,
+    8.0,
+    7.0,
+    4.0
+  ],
+  "unit": "gün",
+  "method": "Kritik yol · Gantt",
+  "note": "2 ve 3 paralel, 4 ikisini bekler. Kritik yol 1 → 2 → 4 → 5. En erken bitiş 29. gün. Paralel kolların süre farkı 3 gün. Kaynak kısıtı yok varsayıldı.",
+  "flow": [
+    "Şube envanteri",
+    "Terminal kurulumu / Personel eğitimi",
+    "Geçiş provası",
+    "Şube açılışı"
+  ],
+  "starts": [
+    0,
+    7,
+    7,
+    18,
+    25
+  ]
+}

@@ -1,0 +1,16 @@
+flowchart TD
+ n0["backend.app"]
+ n1["backend.fetch"]
+ n2["database.schema"]
+ n3["prediction.core"]
+ n4["chatbot.lens"]
+ n5["chatbot.router"]
+ n6["training.train"]
+ n7["Model kayıtları"]
+ n0 --> n1
+ n0 --> n2
+ n0 --> n3
+ n3 --> n4
+ n0 --> n5
+ n6 --> n7
+ n7 --> n3

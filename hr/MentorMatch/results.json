@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    4.075,
+    5.1,
+    5.275,
+    5.825,
+    5.975
+  ],
+  "unit": "menti",
+  "method": "Ekip ortalaması · hedef kontrolü",
+  "note": "Her ekip için 40 gözlem. Hedef ≤ 4 menti. Hedefi karşılayan ekip sayısı 0/5. Ortalamalar bireysel değerlendirme için kullanılamaz.",
+  "flow": [
+    "Kayıt",
+    "Ekip",
+    "Ortalama",
+    "Hedef"
+  ],
+  "starts": []
+}

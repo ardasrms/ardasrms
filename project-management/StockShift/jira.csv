@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Sayım,Task,0,3,
+Raf kodlama,Task,3,9,1
+Nakliye,Task,3,10,1
+Mutabakat,Task,13,3,"2,3"
+Sevk açılışı,Task,16,2,4

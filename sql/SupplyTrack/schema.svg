@@ -1,0 +1,65 @@
+<svg width="444pt" height="156pt"
+ viewBox="0.00 0.00 444.00 155.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 151.5)">
+<title>G</title>
+<!-- category -->
+<g id="node1" class="node">
+<title>category</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-54.5C12,-54.5 112,-54.5 112,-54.5 118,-54.5 124,-60.5 124,-66.5 124,-66.5 124,-86.5 124,-86.5 124,-92.5 118,-98.5 112,-98.5 112,-98.5 12,-98.5 12,-98.5 6,-98.5 0,-92.5 0,-86.5 0,-86.5 0,-66.5 0,-66.5 0,-60.5 6,-54.5 12,-54.5"/>
+<text text-anchor="middle" x="35" y="-73.4" font-family="Arial" font-size="12.00">category</text>
+<polyline fill="none" stroke="#a7a7ae" points="70,-54.5 70,-98.5 "/>
+<text text-anchor="start" x="82" y="-79.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="82" y="-66.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- sku -->
+<g id="node2" class="node">
+<title>sku</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M172,-41.5C172,-41.5 250,-41.5 250,-41.5 256,-41.5 262,-47.5 262,-53.5 262,-53.5 262,-99.5 262,-99.5 262,-105.5 256,-111.5 250,-111.5 250,-111.5 172,-111.5 172,-111.5 166,-111.5 160,-105.5 160,-99.5 160,-99.5 160,-53.5 160,-53.5 160,-47.5 166,-41.5 172,-41.5"/>
+<text text-anchor="middle" x="181.5" y="-73.4" font-family="Arial" font-size="12.00">sku</text>
+<polyline fill="none" stroke="#a7a7ae" points="203,-41.5 203,-111.5 "/>
+<text text-anchor="start" x="215" y="-92.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="215" y="-79.9" font-family="Arial" font-size="12.00">cat FK</text>
+<text text-anchor="start" x="215" y="-66.9" font-family="Arial" font-size="12.00">stock</text>
+<text text-anchor="start" x="215" y="-53.9" font-family="Arial" font-size="12.00">buffer</text>
+</g>
+<!-- category&#45;&gt;sku -->
+<g id="edge1" class="edge">
+<title>category&#45;&gt;sku</title>
+<path fill="none" stroke="#87878d" d="M124.06,-76.5C133.68,-76.5 143.58,-76.5 153.1,-76.5"/>
+<polygon fill="#87878d" stroke="#87878d" points="153.12,-78.78 159.61,-76.5 153.11,-74.23 153.12,-78.78"/>
+</g>
+<!-- sales -->
+<g id="node3" class="node">
+<title>sales</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M310,-90C310,-90 424,-90 424,-90 430,-90 436,-96 436,-102 436,-102 436,-135 436,-135 436,-141 430,-147 424,-147 424,-147 310,-147 310,-147 304,-147 298,-141 298,-135 298,-135 298,-102 298,-102 298,-96 304,-90 310,-90"/>
+<text text-anchor="middle" x="324.5" y="-115.4" font-family="Arial" font-size="12.00">sales</text>
+<polyline fill="none" stroke="#a7a7ae" points="351,-90 351,-147 "/>
+<text text-anchor="start" x="363" y="-128.4" font-family="Arial" font-size="12.00">PK item FK</text>
+<text text-anchor="start" x="363" y="-115.4" font-family="Arial" font-size="12.00">PK day</text>
+<text text-anchor="start" x="363" y="-102.4" font-family="Arial" font-size="12.00">qty</text>
+</g>
+<!-- sku&#45;&gt;sales -->
+<g id="edge2" class="edge">
+<title>sku&#45;&gt;sales</title>
+<path fill="none" stroke="#87878d" d="M262.43,-90.25C271.71,-92.78 281.58,-95.48 291.4,-98.15"/>
+<polygon fill="#87878d" stroke="#87878d" points="290.96,-100.39 297.83,-99.91 292.16,-96 290.96,-100.39"/>
+</g>
+<!-- inbound -->
+<g id="node4" class="node">
+<title>inbound</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M312,-0.5C312,-0.5 422,-0.5 422,-0.5 428,-0.5 434,-6.5 434,-12.5 434,-12.5 434,-58.5 434,-58.5 434,-64.5 428,-70.5 422,-70.5 422,-70.5 312,-70.5 312,-70.5 306,-70.5 300,-64.5 300,-58.5 300,-58.5 300,-12.5 300,-12.5 300,-6.5 306,-0.5 312,-0.5"/>
+<text text-anchor="middle" x="334" y="-32.4" font-family="Arial" font-size="12.00">inbound</text>
+<polyline fill="none" stroke="#a7a7ae" points="368,-0.5 368,-70.5 "/>
+<text text-anchor="start" x="380" y="-51.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="380" y="-38.9" font-family="Arial" font-size="12.00">item FK</text>
+<text text-anchor="start" x="380" y="-25.9" font-family="Arial" font-size="12.00">due</text>
+<text text-anchor="start" x="380" y="-12.9" font-family="Arial" font-size="12.00">qty</text>
+</g>
+<!-- sku&#45;&gt;inbound -->
+<g id="edge3" class="edge">
+<title>sku&#45;&gt;inbound</title>
+<path fill="none" stroke="#87878d" d="M262.43,-63.08C272.3,-60.44 282.85,-57.64 293.29,-54.86"/>
+<polygon fill="#87878d" stroke="#87878d" points="294.07,-57 299.77,-53.13 292.9,-52.61 294.07,-57"/>
+</g>
+</g>
+</svg>

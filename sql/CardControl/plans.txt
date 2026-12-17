@@ -1,0 +1,20 @@
+Limit  (cost=0.43..6810.28 rows=20 width=9) (actual time=0.360..15.420 rows=20 loops=1)
+  Buffers: shared hit=2125
+  ->  Index Scan Backward using change_log_pkey on change_log  (cost=0.43..67758.43 rows=199 width=9) (actual time=0.359..15.413 rows=20 loops=1)
+        Filter: (card_id = 4821)
+        Rows Removed by Filter: 195161
+        Buffers: shared hit=2125
+Planning:
+  Buffers: shared hit=22 read=2 written=2
+Planning Time: 0.166 ms
+Execution Time: 15.438 ms
+Limit  (cost=0.43..80.77 rows=20 width=9) (actual time=0.025..0.051 rows=20 loops=1)
+  Buffers: shared hit=20 read=3 written=3
+  ->  Index Only Scan using recent on change_log  (cost=0.43..799.87 rows=199 width=9) (actual time=0.024..0.049 rows=20 loops=1)
+        Index Cond: (card_id = 4821)
+        Heap Fetches: 20
+        Buffers: shared hit=20 read=3 written=3
+Planning:
+  Buffers: shared hit=4 read=1 written=1
+Planning Time: 0.104 ms
+Execution Time: 0.063 ms

@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Alan planı,Task,0,3,
+Stant yerleşimi,Task,3,3,1
+Konuşmacı teyidi,Task,3,9,1
+Prova,Task,12,10,"2,3"
+Fuar açılışı,Task,22,8,4

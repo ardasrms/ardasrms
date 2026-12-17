@@ -1,0 +1,47 @@
+<svg width="367pt" height="130pt"
+ viewBox="0.00 0.00 367.00 129.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 125.5)">
+<title>G</title>
+<!-- route -->
+<g id="node1" class="node">
+<title>route</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M29,-64C29,-64 112,-64 112,-64 118,-64 124,-70 124,-76 124,-76 124,-109 124,-109 124,-115 118,-121 112,-121 112,-121 29,-121 29,-121 23,-121 17,-115 17,-109 17,-109 17,-76 17,-76 17,-70 23,-64 29,-64"/>
+<text text-anchor="middle" x="43" y="-89.4" font-family="Arial" font-size="12.00">route</text>
+<polyline fill="none" stroke="#a7a7ae" points="69,-64 69,-121 "/>
+<text text-anchor="start" x="81" y="-102.4" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="81" y="-89.4" font-family="Arial" font-size="12.00">label</text>
+<text text-anchor="start" x="81" y="-76.4" font-family="Arial" font-size="12.00">target</text>
+</g>
+<!-- assignment -->
+<g id="node3" class="node">
+<title>assignment</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M189,-29C189,-29 347,-29 347,-29 353,-29 359,-35 359,-41 359,-41 359,-74 359,-74 359,-80 353,-86 347,-86 347,-86 189,-86 189,-86 183,-86 177,-80 177,-74 177,-74 177,-41 177,-41 177,-35 183,-29 189,-29"/>
+<text text-anchor="middle" x="220" y="-54.4" font-family="Arial" font-size="12.00">assignment</text>
+<polyline fill="none" stroke="#a7a7ae" points="263,-29 263,-86 "/>
+<text text-anchor="start" x="275" y="-67.4" font-family="Arial" font-size="12.00">PK parcel FK</text>
+<text text-anchor="start" x="275" y="-54.4" font-family="Arial" font-size="12.00">PK rev</text>
+<text text-anchor="start" x="275" y="-41.4" font-family="Arial" font-size="12.00">route_id FK</text>
+</g>
+<!-- route&#45;&gt;assignment -->
+<g id="edge2" class="edge">
+<title>route&#45;&gt;assignment</title>
+<path fill="none" stroke="#87878d" d="M124.15,-83.07C138.4,-80.52 154.29,-77.68 170.14,-74.84"/>
+<polygon fill="#87878d" stroke="#87878d" points="170.93,-77.01 176.93,-73.62 170.13,-72.53 170.93,-77.01"/>
+</g>
+<!-- shipment -->
+<g id="node2" class="node">
+<title>shipment</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 129,-0.5 129,-0.5 135,-0.5 141,-6.5 141,-12.5 141,-12.5 141,-32.5 141,-32.5 141,-38.5 135,-44.5 129,-44.5 129,-44.5 12,-44.5 12,-44.5 6,-44.5 0,-38.5 0,-32.5 0,-32.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="36.5" y="-19.4" font-family="Arial" font-size="12.00">shipment</text>
+<polyline fill="none" stroke="#a7a7ae" points="73,-0.5 73,-44.5 "/>
+<text text-anchor="start" x="85" y="-25.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="85" y="-12.9" font-family="Arial" font-size="12.00">duration</text>
+</g>
+<!-- shipment&#45;&gt;assignment -->
+<g id="edge1" class="edge">
+<title>shipment&#45;&gt;assignment</title>
+<path fill="none" stroke="#87878d" d="M141.25,-34.99C150.7,-36.68 160.52,-38.44 170.33,-40.19"/>
+<polygon fill="#87878d" stroke="#87878d" points="169.98,-42.44 176.78,-41.35 170.78,-37.96 169.98,-42.44"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "Sesli",
+    "Görüntülü"
+  ],
+  "values": [
+    6.734,
+    7.774
+  ],
+  "unit": "katkı",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = 1.04 katkı. Normal yaklaşımla %95 güven aralığı [0.52, 1.56]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

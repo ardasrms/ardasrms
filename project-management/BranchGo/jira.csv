@@ -1,0 +1,6 @@
+﻿Summary,Issue Type,Start day,Duration,Depends on
+Şube envanteri,Task,0,7,
+Terminal kurulumu,Task,7,11,1
+Personel eğitimi,Task,7,8,1
+Geçiş provası,Task,18,7,"2,3"
+Şube açılışı,Task,25,4,4

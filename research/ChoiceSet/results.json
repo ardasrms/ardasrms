@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "3 ürün",
+    "9 ürün"
+  ],
+  "values": [
+    46.022,
+    56.212
+  ],
+  "unit": "saniye",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = 10.19 saniye. Normal yaklaşımla %95 güven aralığı [6.77, 13.61]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

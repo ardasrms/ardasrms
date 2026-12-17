@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    4.0,
+    4.0,
+    3.0,
+    3.0,
+    4.0
+  ],
+  "unit": "adet",
+  "method": "sensör · aykırı",
+  "note": "Beş grupta 100’er gözlem. Q3 + 1,5 × IQR üstündeki kayıtlar sayılır. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "aykırı",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

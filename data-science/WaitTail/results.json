@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    28.491,
+    24.712,
+    23.225,
+    24.641,
+    23.568
+  ],
+  "unit": "bekleme dk",
+  "method": "bekleme dk · P95",
+  "note": "Beş grupta 100’er gözlem. 95. yüzdelik değer kullanılır. Grup farkları nedensellik göstermez.",
+  "flow": [
+    "Örnek",
+    "Grupla",
+    "P95",
+    "Karşılaştır"
+  ],
+  "starts": []
+}

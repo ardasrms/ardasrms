@@ -1,0 +1,62 @@
+<svg width="496pt" height="116pt"
+ viewBox="0.00 0.00 496.00 116.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 112)">
+<title>G</title>
+<!-- team -->
+<g id="node1" class="node">
+<title>team</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M19.5,-63.5C19.5,-63.5 100.5,-63.5 100.5,-63.5 106.5,-63.5 112.5,-69.5 112.5,-75.5 112.5,-75.5 112.5,-95.5 112.5,-95.5 112.5,-101.5 106.5,-107.5 100.5,-107.5 100.5,-107.5 19.5,-107.5 19.5,-107.5 13.5,-107.5 7.5,-101.5 7.5,-95.5 7.5,-95.5 7.5,-75.5 7.5,-75.5 7.5,-69.5 13.5,-63.5 19.5,-63.5"/>
+<text text-anchor="middle" x="33" y="-82.4" font-family="Arial" font-size="12.00">team</text>
+<polyline fill="none" stroke="#a7a7ae" points="58.5,-63.5 58.5,-107.5 "/>
+<text text-anchor="start" x="70.5" y="-88.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="70.5" y="-75.9" font-family="Arial" font-size="12.00">label</text>
+</g>
+<!-- ticket -->
+<g id="node3" class="node">
+<title>ticket</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M168,-18.5C168,-18.5 282,-18.5 282,-18.5 288,-18.5 294,-24.5 294,-30.5 294,-30.5 294,-76.5 294,-76.5 294,-82.5 288,-88.5 282,-88.5 282,-88.5 168,-88.5 168,-88.5 162,-88.5 156,-82.5 156,-76.5 156,-76.5 156,-30.5 156,-30.5 156,-24.5 162,-18.5 168,-18.5"/>
+<text text-anchor="middle" x="182" y="-50.4" font-family="Arial" font-size="12.00">ticket</text>
+<polyline fill="none" stroke="#a7a7ae" points="208,-18.5 208,-88.5 "/>
+<text text-anchor="start" x="220" y="-69.9" font-family="Arial" font-size="12.00">PK id</text>
+<text text-anchor="start" x="220" y="-56.9" font-family="Arial" font-size="12.00">team_id FK</text>
+<text text-anchor="start" x="220" y="-43.9" font-family="Arial" font-size="12.00">p FK</text>
+<text text-anchor="start" x="220" y="-30.9" font-family="Arial" font-size="12.00">opened</text>
+</g>
+<!-- team&#45;&gt;ticket -->
+<g id="edge1" class="edge">
+<title>team&#45;&gt;ticket</title>
+<path fill="none" stroke="#87878d" d="M112.57,-75.38C124.25,-73.08 136.88,-70.6 149.29,-68.17"/>
+<polygon fill="#87878d" stroke="#87878d" points="149.82,-70.38 155.76,-66.9 148.94,-65.92 149.82,-70.38"/>
+</g>
+<!-- sla -->
+<g id="node2" class="node">
+<title>sla</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M12,-0.5C12,-0.5 108,-0.5 108,-0.5 114,-0.5 120,-6.5 120,-12.5 120,-12.5 120,-32.5 120,-32.5 120,-38.5 114,-44.5 108,-44.5 108,-44.5 12,-44.5 12,-44.5 6,-44.5 0,-38.5 0,-32.5 0,-32.5 0,-12.5 0,-12.5 0,-6.5 6,-0.5 12,-0.5"/>
+<text text-anchor="middle" x="20" y="-19.4" font-family="Arial" font-size="12.00">sla</text>
+<polyline fill="none" stroke="#a7a7ae" points="40,-0.5 40,-44.5 "/>
+<text text-anchor="start" x="52" y="-25.9" font-family="Arial" font-size="12.00">PK priority</text>
+<text text-anchor="start" x="52" y="-12.9" font-family="Arial" font-size="12.00">minutes</text>
+</g>
+<!-- sla&#45;&gt;ticket -->
+<g id="edge2" class="edge">
+<title>sla&#45;&gt;ticket</title>
+<path fill="none" stroke="#87878d" d="M120.31,-33.78C129.79,-35.58 139.71,-37.47 149.49,-39.33"/>
+<polygon fill="#87878d" stroke="#87878d" points="149.08,-41.57 155.89,-40.55 149.93,-37.1 149.08,-41.57"/>
+</g>
+<!-- reply -->
+<g id="node4" class="node">
+<title>reply</title>
+<path fill="#f7f7fa" stroke="#a7a7ae" d="M342,-31.5C342,-31.5 476,-31.5 476,-31.5 482,-31.5 488,-37.5 488,-43.5 488,-43.5 488,-63.5 488,-63.5 488,-69.5 482,-75.5 476,-75.5 476,-75.5 342,-75.5 342,-75.5 336,-75.5 330,-69.5 330,-63.5 330,-63.5 330,-43.5 330,-43.5 330,-37.5 336,-31.5 342,-31.5"/>
+<text text-anchor="middle" x="355.5" y="-50.4" font-family="Arial" font-size="12.00">reply</text>
+<polyline fill="none" stroke="#a7a7ae" points="381,-31.5 381,-75.5 "/>
+<text text-anchor="start" x="393" y="-56.9" font-family="Arial" font-size="12.00">PK ticket_id FK</text>
+<text text-anchor="start" x="393" y="-43.9" font-family="Arial" font-size="12.00">PK sent</text>
+</g>
+<!-- ticket&#45;&gt;reply -->
+<g id="edge3" class="edge">
+<title>ticket&#45;&gt;reply</title>
+<path fill="none" stroke="#87878d" d="M294.03,-53.5C303.54,-53.5 313.42,-53.5 323.2,-53.5"/>
+<polygon fill="#87878d" stroke="#87878d" points="323.45,-55.78 329.95,-53.5 323.45,-51.23 323.45,-55.78"/>
+</g>
+</g>
+</svg>

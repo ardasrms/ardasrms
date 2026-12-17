@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "values": [
+    85.0,
+    90.0,
+    85.0,
+    85.0,
+    85.0
+  ],
+  "unit": "%",
+  "method": "LogisticRegression",
+  "note": "Girdiler 0–100 endeksli. İlk 600 kayıt eğitim, kalan 200 kayıt beş eşit test dilimi. Doğruluk 86.00 %. Hedef sentetik bağıntıdan üretildi. Gerçek doğrulama gerekir.",
+  "flow": [
+    "Endeks",
+    "600 / 200",
+    "Logit",
+    "%"
+  ],
+  "starts": []
+}

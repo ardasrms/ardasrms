@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "%60",
+    "%70",
+    "%80",
+    "%90",
+    "%100"
+  ],
+  "values": [
+    252.0,
+    294.0,
+    336.0,
+    378.0,
+    420.0
+  ],
+  "unit": "saat/ay",
+  "method": "Onay akışı · kapasite",
+  "note": "Ayda 2100 işlem, işlem başına 18 → 6 dakika. Saat değeri 200 TL, yatırım 170000 TL. %80 kullanımda teorik geri dönüş 2.5 ay. Boşalan süre nakit tasarrufu garantilemez.",
+  "flow": [
+    "Mevcut",
+    "Onay akışı",
+    "Kapasite",
+    "Geri dönüş"
+  ],
+  "starts": []
+}

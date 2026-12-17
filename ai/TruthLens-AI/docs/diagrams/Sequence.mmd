@@ -1,0 +1,9 @@
+sequenceDiagram
+ Okur->>API: POST analyze
+ API->>Model: Tahmin
+ Model->>API: Risk
+ API->>Kanıt: Eşleştir
+ Kanıt->>API: Durum
+ API->>Veritabanı: Kaydet
+ Veritabanı->>API: Kimlik
+ API->>Okur: JSON

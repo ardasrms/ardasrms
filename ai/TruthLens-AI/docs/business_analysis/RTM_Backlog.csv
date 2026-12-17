@@ -1,0 +1,31 @@
+﻿FR,US,İşlev,Öykü,Test,Sprint,Öncelik
+FR01,US01,Hesap açma,Bir okur olarak kişisel çalışma alanı oluşturmak istiyorum.,"TC01, TC02",1,P0
+FR02,US02,Oturum,Bir okur olarak kayıtlarıma erişmek istiyorum.,"TC03, TC04",1,P0
+FR03,US03,Metin,Bir editör olarak haberin girişini değerlendirmek istiyorum.,"TC05, TC06",1,P0
+FR04,US04,Başlık,Bir editör olarak hızlı ön inceleme yapmak istiyorum.,"TC07, TC08",1,P0
+FR05,US05,Dil,Bir araştırmacı olarak dil tahminini düzeltmek istiyorum.,"TC09, TC10",1,P0
+FR06,US06,Bağlantı,Bir editör olarak metin kopyalamadan çalışmak istiyorum.,"TC11, TC12",2,P0
+FR07,US07,Toplu giriş,Bir araştırmacı olarak birden fazla haberi taramak istiyorum.,"TC13, TC14",2,P0
+FR08,US08,Açıklama,Bir editör olarak kararı etkileyen terimleri görmek istiyorum.,"TC15, TC16",2,P0
+FR09,US09,Kanıt desteği,Bir okur olarak kaynağa ulaşmak istiyorum.,"TC17, TC18",2,P0
+FR10,US10,Çelişki,Bir editör olarak karşıt ifadeyi belirlemek istiyorum.,"TC19, TC20",2,P0
+FR11,US11,Dil işareti,Bir editör olarak sansasyonel ifadeyi ayırmak istiyorum.,"TC21, TC22",3,P1
+FR12,US12,Duygu,Bir okur olarak haberin tonunu görmek istiyorum.,"TC23, TC24",3,P1
+FR13,US13,Benzerlik,Bir araştırmacı olarak önceki kayıtla kıyaslamak istiyorum.,"TC25, TC26",3,P1
+FR14,US14,Sohbet,Bir okur olarak iddianın dayanağını sormak istiyorum.,"TC27, TC28",3,P1
+FR15,US15,Sohbet geçmişi,Bir okur olarak önceki soruyu bulmak istiyorum.,"TC29, TC30",3,P1
+FR16,US16,Geçmiş,Bir okur olarak analizi yeniden açmak istiyorum.,"TC31, TC32",4,P1
+FR17,US17,Favori,Bir okur olarak incelemeyi saklamak istiyorum.,"TC33, TC34",4,P1
+FR18,US18,Geri bildirim,Bir okur olarak sonucu değerlendirmek istiyorum.,"TC35, TC36",4,P1
+FR19,US19,Rapor,Bir editör olarak sonucu paylaşmadan incelemek istiyorum.,"TC37, TC38",4,P1
+FR20,US20,Filtre,Bir araştırmacı olarak dönem seçmek istiyorum.,"TC39, TC40",4,P1
+FR21,US21,Dışa aktarım,Bir araştırmacı olarak filtreli kayıtları almak istiyorum.,TC41,5,P2
+FR22,US22,Modeller,Bir araştırmacı olarak deneyleri karşılaştırmak istiyorum.,TC42,5,P2
+FR23,US23,Tema,Bir okur olarak gece okumak istiyorum.,TC43,5,P2
+FR24,US24,Arayüz dili,Bir okur olarak İngilizce gezinmek istiyorum.,TC44,5,P2
+FR25,US25,Yönetim,Bir yönetici olarak işlem sayılarını görmek istiyorum.,TC45,5,P2
+FR26,US26,Sağlık,Bir operatör olarak servisi izlemek istiyorum.,TC46,6,P2
+FR27,US27,Özet,Bir editör olarak hızlı gözden geçirmek istiyorum.,TC47,6,P2
+FR28,US28,Kategori,Bir araştırmacı olarak ekonomi haberini ayırmak istiyorum.,TC48,6,P2
+FR29,US29,Çevrimdışı demo,Bir aday olarak sunucusuz tanıtım yapmak istiyorum.,TC49,6,P2
+FR30,US30,Çıkış,Bir okur olarak oturumu sonlandırmak istiyorum.,TC50,6,P2

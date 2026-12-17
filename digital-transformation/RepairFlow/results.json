@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "%60",
+    "%70",
+    "%80",
+    "%90",
+    "%100"
+  ],
+  "values": [
+    122.4,
+    142.8,
+    163.2,
+    183.6,
+    204.0
+  ],
+  "unit": "saat/ay",
+  "method": "Mobil iş emri · kapasite",
+  "note": "Ayda 720 işlem, işlem başına 28 → 11 dakika. Saat değeri 200 TL, yatırım 125000 TL. %80 kullanımda teorik geri dönüş 3.8 ay. Boşalan süre nakit tasarrufu garantilemez.",
+  "flow": [
+    "Mevcut",
+    "Mobil iş emri",
+    "Kapasite",
+    "Geri dönüş"
+  ],
+  "starts": []
+}

@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "içerik 0",
+    "içerik 1",
+    "içerik 2",
+    "içerik 3",
+    "içerik 4"
+  ],
+  "values": [
+    498.96,
+    516.016,
+    533.025,
+    549.987,
+    567.017
+  ],
+  "unit": "saniye",
+  "method": "Spark SQL · AVG / içerik",
+  "note": "1.000.000 olay beş gruba ayrıldı. Spark SQL çıktısı NumPy ile doğrulandı. CSV ilk 500 olayı içerir. Yerel test küme performansını göstermez.",
+  "flow": [
+    "range(1M)",
+    "içerik",
+    "AVG",
+    "NumPy"
+  ],
+  "starts": []
+}

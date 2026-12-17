@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "Okuma",
+    "Kısa sınav"
+  ],
+  "values": [
+    65.49,
+    72.577
+  ],
+  "unit": "puan",
+  "method": "Bağımsız gruplar · A/B",
+  "note": "Her kolda 80 simülasyon. B − A = 7.09 puan. Normal yaklaşımla %95 güven aralığı [2.13, 12.04]. Etki, veri üretiminde varsayıldı. Katılımcı verisi veya saha bulgusu değildir.",
+  "flow": [
+    "Hipotez",
+    "A / B",
+    "Fark",
+    "%95 GA"
+  ],
+  "starts": []
+}

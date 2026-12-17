@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "Keşif",
+    "Kablolama",
+    "Cihaz ayarı",
+    "Kapsama testi",
+    "Devir"
+  ],
+  "values": [
+    8.0,
+    9.0,
+    4.0,
+    8.0,
+    4.0
+  ],
+  "unit": "gün",
+  "method": "Kritik yol · Gantt",
+  "note": "2 ve 3 paralel, 4 ikisini bekler. Kritik yol 1 → 2 → 4 → 5. En erken bitiş 29. gün. Paralel kolların süre farkı 5 gün. Kaynak kısıtı yok varsayıldı.",
+  "flow": [
+    "Keşif",
+    "Kablolama / Cihaz ayarı",
+    "Kapsama testi",
+    "Devir"
+  ],
+  "starts": [
+    0,
+    8,
+    8,
+    17,
+    25
+  ]
+}
